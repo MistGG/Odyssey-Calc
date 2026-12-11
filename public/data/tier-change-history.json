@@ -1,6 +1,179 @@
 {
-  "updated_at": "2026-12-10T13:21:04.630Z",
+  "updated_at": "2026-12-11T09:07:10.789Z",
   "runs": [
+    {
+      "id": "2026-12-11T09:07:10.881Z-oghmqm",
+      "finishedAt": "2026-12-11T09:07:10.881Z",
+      "mode": "force",
+      "refreshedCount": 577,
+      "apiCount": 6,
+      "tierCount": 6,
+      "sampleDigimon": [
+        {
+          "id": "d1iu31rq",
+          "name": "Sakuyamon Miko Mode",
+          "cause": "api"
+        },
+        {
+          "id": "d1gw4973",
+          "name": "Sakuyamon Miko Mode(Sealed)",
+          "cause": "api"
+        },
+        {
+          "id": "d1z0chza",
+          "name": "Sakuyamon Miko Mode(Sealed)",
+          "cause": "api"
+        },
+        {
+          "id": "d1j2af2f",
+          "name": "Armagemon",
+          "cause": "api"
+        },
+        {
+          "id": "d1jvbsld",
+          "name": "Imperialdramon Paladin Mode(Awakened)",
+          "cause": "api"
+        },
+        {
+          "id": "d1wa5fpp",
+          "name": "Sakuyamon Miko Mode",
+          "cause": "api"
+        }
+      ],
+      "apiDiffById": {
+        "d1gw4973": [
+          "HP: 27954 -> 29304",
+          "Attack: 4131 -> 4374",
+          "Stats.ds: 53639 -> 56500",
+          "Stats.defense: 679 -> 706"
+        ],
+        "d1z0chza": [
+          "HP: 21805 -> 22885",
+          "Attack: 16194 -> 16707",
+          "Stats.ds: 20083 -> 21405",
+          "Stats.defense: 487 -> 514",
+          "Stats.atk_speed: 1100 -> 1500",
+          "Skill Kitsune-bi base_dmg: 34533 -> 41785",
+          "Skill Kitsune-bi scaling: 4145 -> 5015",
+          "Skill Raijin Kuda base_dmg: 46204 -> 55907"
+        ]
+      },
+      "apiDiffs": [
+        {
+          "id": "d1gw4973",
+          "name": "Sakuyamon Miko Mode(Sealed)",
+          "lines": [
+            "HP: 27954 -> 29304",
+            "Attack: 4131 -> 4374",
+            "Stats.ds: 53639 -> 56500",
+            "Stats.defense: 679 -> 706"
+          ]
+        },
+        {
+          "id": "d1z0chza",
+          "name": "Sakuyamon Miko Mode(Sealed)",
+          "lines": [
+            "HP: 21805 -> 22885",
+            "Attack: 16194 -> 16707",
+            "Stats.ds: 20083 -> 21405",
+            "Stats.defense: 487 -> 514",
+            "Stats.atk_speed: 1100 -> 1500",
+            "Skill Kitsune-bi base_dmg: 34533 -> 41785",
+            "Skill Kitsune-bi scaling: 4145 -> 5015",
+            "Skill Raijin Kuda base_dmg: 46204 -> 55907"
+          ]
+        }
+      ],
+      "summary": {
+        "finishedAt": "2026-12-11T09:07:10.881Z",
+        "mode": "force",
+        "refreshedCount": 577,
+        "dpsUp": [
+          {
+            "id": "d1gw4973",
+            "name": "Sakuyamon Miko Mode(Sealed)",
+            "role": "Support",
+            "before": 37661.66963802195,
+            "after": 37754.29085043958,
+            "delta": 92.62121241763089
+          },
+          {
+            "id": "d1z0chza",
+            "name": "Sakuyamon Miko Mode(Sealed)",
+            "role": "Ranged DPS",
+            "before": 106830.5888645456,
+            "after": 146674.79314052706,
+            "delta": 39844.204275981465
+          }
+        ],
+        "dpsDown": [],
+        "dpsNew": [
+          {
+            "id": "d1iu31rq",
+            "name": "Sakuyamon Miko Mode",
+            "role": "Support",
+            "after": 59778.56287153845
+          },
+          {
+            "id": "d1j2af2f",
+            "name": "Armagemon",
+            "role": "Ranged DPS",
+            "after": 162616.20524369887
+          },
+          {
+            "id": "d1jvbsld",
+            "name": "Imperialdramon Paladin Mode(Awakened)",
+            "role": "Caster",
+            "after": 197002.2293825799
+          },
+          {
+            "id": "d1wa5fpp",
+            "name": "Sakuyamon Miko Mode",
+            "role": "Ranged DPS",
+            "after": 219146.98876663108
+          }
+        ],
+        "tankUp": [],
+        "tankDown": [],
+        "tankNew": [],
+        "healerUp": [],
+        "healerDown": [],
+        "healerNew": [
+          {
+            "id": "d1iu31rq",
+            "name": "Sakuyamon Miko Mode",
+            "role": "Support",
+            "after": 6.748566087333609
+          }
+        ],
+        "statusChanges": [
+          {
+            "id": "d1iu31rq",
+            "name": "Sakuyamon Miko Mode",
+            "role": "Support",
+            "to": "complete"
+          },
+          {
+            "id": "d1j2af2f",
+            "name": "Armagemon",
+            "role": "Ranged DPS",
+            "to": "complete"
+          },
+          {
+            "id": "d1jvbsld",
+            "name": "Imperialdramon Paladin Mode(Awakened)",
+            "role": "Caster",
+            "to": "complete"
+          },
+          {
+            "id": "d1wa5fpp",
+            "name": "Sakuyamon Miko Mode",
+            "role": "Ranged DPS",
+            "to": "complete"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-10T13:21:04.663Z-517bl6",
       "finishedAt": "2026-12-10T13:21:04.663Z",
@@ -5959,32 +6132,6 @@
       "apiDiffs": [],
       "summary": {
         "finishedAt": "2026-10-24T15:34:05.232Z",
-        "mode": "force",
-        "refreshedCount": 521,
-        "dpsUp": [],
-        "dpsDown": [],
-        "dpsNew": [],
-        "tankUp": [],
-        "tankDown": [],
-        "tankNew": [],
-        "healerUp": [],
-        "healerDown": [],
-        "healerNew": [],
-        "statusChanges": []
-      }
-    },
-    {
-      "id": "2026-10-24T10:31:05.390Z-6cza4a",
-      "finishedAt": "2026-10-24T10:31:05.390Z",
-      "mode": "force",
-      "refreshedCount": 521,
-      "apiCount": 0,
-      "tierCount": 0,
-      "sampleDigimon": [],
-      "apiDiffById": {},
-      "apiDiffs": [],
-      "summary": {
-        "finishedAt": "2026-10-24T10:31:05.390Z",
         "mode": "force",
         "refreshedCount": 521,
         "dpsUp": [],
