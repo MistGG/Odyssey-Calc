@@ -1,6 +1,82 @@
 {
-  "updated_at": "2026-12-11T09:07:10.789Z",
+  "updated_at": "2026-12-12T05:21:36.696Z",
   "runs": [
+    {
+      "id": "2026-12-12T05:21:36.732Z-kfbi54",
+      "finishedAt": "2026-12-12T05:21:36.732Z",
+      "mode": "force",
+      "refreshedCount": 577,
+      "apiCount": 2,
+      "tierCount": 2,
+      "sampleDigimon": [
+        {
+          "id": "d1wa5fpp",
+          "name": "Sakuyamon Miko Mode",
+          "cause": "api"
+        },
+        {
+          "id": "d1z0chza",
+          "name": "Sakuyamon Miko Mode(Sealed)",
+          "cause": "api"
+        }
+      ],
+      "apiDiffById": {
+        "d1z0chza": [
+          "Attack: 16707 -> 16036"
+        ],
+        "d1wa5fpp": [
+          "Attack: 19957 -> 19286"
+        ]
+      },
+      "apiDiffs": [
+        {
+          "id": "d1z0chza",
+          "name": "Sakuyamon Miko Mode(Sealed)",
+          "lines": [
+            "Attack: 16707 -> 16036"
+          ]
+        },
+        {
+          "id": "d1wa5fpp",
+          "name": "Sakuyamon Miko Mode",
+          "lines": [
+            "Attack: 19957 -> 19286"
+          ]
+        }
+      ],
+      "summary": {
+        "finishedAt": "2026-12-12T05:21:36.732Z",
+        "mode": "force",
+        "refreshedCount": 577,
+        "dpsUp": [],
+        "dpsDown": [
+          {
+            "id": "d1z0chza",
+            "name": "Sakuyamon Miko Mode(Sealed)",
+            "role": "Ranged DPS",
+            "before": 146674.79314052706,
+            "after": 145957.84629613467,
+            "delta": -716.9468443923979
+          },
+          {
+            "id": "d1wa5fpp",
+            "name": "Sakuyamon Miko Mode",
+            "role": "Ranged DPS",
+            "before": 219146.98876663108,
+            "after": 218406.3719097132,
+            "delta": -740.6168569178844
+          }
+        ],
+        "dpsNew": [],
+        "tankUp": [],
+        "tankDown": [],
+        "tankNew": [],
+        "healerUp": [],
+        "healerDown": [],
+        "healerNew": [],
+        "statusChanges": []
+      }
+    },
     {
       "id": "2026-12-11T09:07:10.881Z-oghmqm",
       "finishedAt": "2026-12-11T09:07:10.881Z",
@@ -6106,32 +6182,6 @@
       "apiDiffs": [],
       "summary": {
         "finishedAt": "2026-10-24T20:27:55.689Z",
-        "mode": "force",
-        "refreshedCount": 521,
-        "dpsUp": [],
-        "dpsDown": [],
-        "dpsNew": [],
-        "tankUp": [],
-        "tankDown": [],
-        "tankNew": [],
-        "healerUp": [],
-        "healerDown": [],
-        "healerNew": [],
-        "statusChanges": []
-      }
-    },
-    {
-      "id": "2026-10-24T15:34:05.232Z-k2ot8g",
-      "finishedAt": "2026-10-24T15:34:05.232Z",
-      "mode": "force",
-      "refreshedCount": 521,
-      "apiCount": 0,
-      "tierCount": 0,
-      "sampleDigimon": [],
-      "apiDiffById": {},
-      "apiDiffs": [],
-      "summary": {
-        "finishedAt": "2026-10-24T15:34:05.232Z",
         "mode": "force",
         "refreshedCount": 521,
         "dpsUp": [],
