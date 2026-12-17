@@ -1,6 +1,73 @@
 {
-  "updated_at": "2026-12-17T12:37:52.540Z",
+  "updated_at": "2026-12-17T21:57:40.327Z",
   "runs": [
+    {
+      "id": "2026-12-17T21:57:40.349Z-wxql82",
+      "finishedAt": "2026-12-17T21:57:40.349Z",
+      "mode": "force",
+      "refreshedCount": 577,
+      "apiCount": 1,
+      "tierCount": 1,
+      "sampleDigimon": [
+        {
+          "id": "d1j2af2f",
+          "name": "Armagemon",
+          "cause": "api"
+        }
+      ],
+      "apiDiffById": {
+        "d1j2af2f": [
+          "HP: 29128 -> 29880",
+          "Attack: 19444 -> 18365",
+          "Stats.ds: 20426 -> 21382",
+          "Stats.crit_rate: 5092 -> 5601",
+          "Stats.hit_rate: 1782 -> 1960",
+          "Stats.dex: 1650 -> 1815",
+          "Skill Ruin Talon base_dmg: 38810 -> 84604",
+          "Skill Ruin Talon scaling: 4657 -> 10152"
+        ]
+      },
+      "apiDiffs": [
+        {
+          "id": "d1j2af2f",
+          "name": "Armagemon",
+          "lines": [
+            "HP: 29128 -> 29880",
+            "Attack: 19444 -> 18365",
+            "Stats.ds: 20426 -> 21382",
+            "Stats.crit_rate: 5092 -> 5601",
+            "Stats.hit_rate: 1782 -> 1960",
+            "Stats.dex: 1650 -> 1815",
+            "Skill Ruin Talon base_dmg: 38810 -> 84604",
+            "Skill Ruin Talon scaling: 4657 -> 10152"
+          ]
+        }
+      ],
+      "summary": {
+        "finishedAt": "2026-12-17T21:57:40.349Z",
+        "mode": "force",
+        "refreshedCount": 577,
+        "dpsUp": [
+          {
+            "id": "d1j2af2f",
+            "name": "Armagemon",
+            "role": "Ranged DPS",
+            "before": 162616.20524369887,
+            "after": 206323.3500155693,
+            "delta": 43707.14477187043
+          }
+        ],
+        "dpsDown": [],
+        "dpsNew": [],
+        "tankUp": [],
+        "tankDown": [],
+        "tankNew": [],
+        "healerUp": [],
+        "healerDown": [],
+        "healerNew": [],
+        "statusChanges": []
+      }
+    },
     {
       "id": "2026-12-17T12:37:52.562Z-ufjd4w",
       "finishedAt": "2026-12-17T12:37:52.562Z",
@@ -6084,32 +6151,6 @@
       "apiDiffs": [],
       "summary": {
         "finishedAt": "2026-10-27T17:40:13.105Z",
-        "mode": "force",
-        "refreshedCount": 522,
-        "dpsUp": [],
-        "dpsDown": [],
-        "dpsNew": [],
-        "tankUp": [],
-        "tankDown": [],
-        "tankNew": [],
-        "healerUp": [],
-        "healerDown": [],
-        "healerNew": [],
-        "statusChanges": []
-      }
-    },
-    {
-      "id": "2026-10-27T11:59:02.834Z-xlyzit",
-      "finishedAt": "2026-10-27T11:59:02.834Z",
-      "mode": "force",
-      "refreshedCount": 522,
-      "apiCount": 0,
-      "tierCount": 0,
-      "sampleDigimon": [],
-      "apiDiffById": {},
-      "apiDiffs": [],
-      "summary": {
-        "finishedAt": "2026-10-27T11:59:02.834Z",
         "mode": "force",
         "refreshedCount": 522,
         "dpsUp": [],
