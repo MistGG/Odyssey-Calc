@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-18T04:14:35.774Z",
+  "updated_at": "2026-12-18T12:13:14.501Z",
   "runs": [
+    {
+      "id": "2026-12-18T12:13:14.520Z-cisr2u",
+      "finishedAt": "2026-12-18T12:13:14.520Z",
+      "mode": "force",
+      "refreshedCount": 571,
+      "apiCount": 0,
+      "tierCount": 0,
+      "sampleDigimon": [],
+      "apiDiffById": {},
+      "apiDiffs": [],
+      "summary": {
+        "finishedAt": "2026-12-18T12:13:14.520Z",
+        "mode": "force",
+        "refreshedCount": 571,
+        "dpsUp": [],
+        "dpsDown": [],
+        "dpsNew": [],
+        "tankUp": [],
+        "tankDown": [],
+        "tankNew": [],
+        "healerUp": [],
+        "healerDown": [],
+        "healerNew": [],
+        "statusChanges": []
+      }
+    },
     {
       "id": "2026-12-18T04:14:35.809Z-cv0ujr",
       "finishedAt": "2026-12-18T04:14:35.809Z",
@@ -6770,32 +6796,6 @@
         "finishedAt": "2026-10-28T04:21:42.828Z",
         "mode": "force",
         "refreshedCount": 521,
-        "dpsUp": [],
-        "dpsDown": [],
-        "dpsNew": [],
-        "tankUp": [],
-        "tankDown": [],
-        "tankNew": [],
-        "healerUp": [],
-        "healerDown": [],
-        "healerNew": [],
-        "statusChanges": []
-      }
-    },
-    {
-      "id": "2026-10-27T22:01:22.639Z-8t8hur",
-      "finishedAt": "2026-10-27T22:01:22.639Z",
-      "mode": "force",
-      "refreshedCount": 522,
-      "apiCount": 0,
-      "tierCount": 0,
-      "sampleDigimon": [],
-      "apiDiffById": {},
-      "apiDiffs": [],
-      "summary": {
-        "finishedAt": "2026-10-27T22:01:22.639Z",
-        "mode": "force",
-        "refreshedCount": 522,
         "dpsUp": [],
         "dpsDown": [],
         "dpsNew": [],
