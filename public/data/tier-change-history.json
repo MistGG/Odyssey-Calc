@@ -1,6 +1,675 @@
 {
-  "updated_at": "2026-12-17T21:57:40.327Z",
+  "updated_at": "2026-12-18T04:14:35.774Z",
   "runs": [
+    {
+      "id": "2026-12-18T04:14:35.809Z-cv0ujr",
+      "finishedAt": "2026-12-18T04:14:35.809Z",
+      "mode": "force",
+      "refreshedCount": 571,
+      "apiCount": 32,
+      "tierCount": 32,
+      "sampleDigimon": [
+        {
+          "id": "dm5i9q9",
+          "name": "Armagemon",
+          "cause": "api"
+        },
+        {
+          "id": "d17v82l5",
+          "name": "Armagemon(Sealed)",
+          "cause": "api"
+        },
+        {
+          "id": "d1eewo31",
+          "name": "Dukemon Crimson Mode(Realized)",
+          "cause": "api"
+        },
+        {
+          "id": "dqo7jbd",
+          "name": "Dukemon Crimson Mode(Sealed)",
+          "cause": "api"
+        },
+        {
+          "id": "dqrg16y",
+          "name": "Kuwagamon",
+          "cause": "api"
+        },
+        {
+          "id": "dur84ce",
+          "name": "Kuzuhamon Miko Mode",
+          "cause": "api"
+        },
+        {
+          "id": "d1rdn22s",
+          "name": "Kuzuhamon Miko Mode(Sealed)",
+          "cause": "api"
+        },
+        {
+          "id": "d1es9yeq",
+          "name": "MedievalDukemon",
+          "cause": "api"
+        },
+        {
+          "id": "duuqeyk",
+          "name": "Mervamon",
+          "cause": "api"
+        },
+        {
+          "id": "d18dz2g5",
+          "name": "Mervamon(Sealed)",
+          "cause": "api"
+        },
+        {
+          "id": "d1mtyzs7",
+          "name": "PileVolcamon",
+          "cause": "api"
+        },
+        {
+          "id": "d1karibs",
+          "name": "Scorpiomon",
+          "cause": "api"
+        }
+      ],
+      "apiDiffById": {
+        "d1ua3ze0": [
+          "Skill Pandemonium Ward description: \"Belial Vamdemon binds the party in a cloak of pandemonium, swelling their lifeforce while sin shrouds their flesh. Increases MaxHP by 438 (+140 per Skill Level) and increases Evasion by 3% (+0.42% per Skill Level) for 20 seconds.\" -> \"Belial Vamdemon binds the party in a cloak of pandemonium, sin knitting their flesh and quickening their strikes. Restores 5% of MaxHP, increases Attack Speed by 10% and reduces damage taken by 15% for 20 seconds.\"",
+          "Skill Pandemonium Ward buff description: \"Increases MaxHP by 438 (+140 per Skill Level) and increases Evasion by 3% (+0.42% per Skill Level) for 20 seconds.\" -> \"Restores 5% of MaxHP, increases Attack Speed by 10% and reduces damage taken by 15% for 20 seconds.\"",
+          "Skill Lord of Dread description: \"Belial Vamdemon imposes the will of the Lord of Dread upon the battlefield, mending allies with corrupted vitality and turning aside what cannot be denied. Reduces damage taken by 22%, restores 3050 HP (+976 per Skill Level), and restores 976 HP per tick for 20 seconds.\" -> \"Belial Vamdemon imposes the will of the Lord of Dread upon the battlefield, mending himself with corrupted vitality and turning aside what cannot be denied. Reduces damage taken by 22%, restores 3050 HP (+976 per Skill Level), and restores 1% of MaxHP every second for 20 seconds.\"",
+          "Skill Lord of Dread buff description: \"Reduces damage taken by 22%, restores 3050 HP (+976 per Skill Level), and restores 976 HP per tick for 20 seconds.\" -> \"Reduces damage taken by 22%, restores 3050 HP (+976 per Skill Level), and restores 1% of MaxHP every second for 20 seconds.\""
+        ],
+        "d1xkgxtr": [
+          "Skill Touhakken description: \"Copies your body to attack the opponent\" -> \"Renamon hurls a foxfire comet of ice at the target. Frostbite then deals 81 damage every second for 10 seconds.\"",
+          "Skill Touhakken buff name: \"\" -> \"Frostbite\"",
+          "Skill Touhakken buff description: \"\" -> \"Frost bites into the target and deals damage every second.\"",
+          "Skill Touhakken buff duration: 0 -> 10",
+          "Skill Koyousetsu cast_time: 3.3 -> 1.667",
+          "Skill Koyousetsu description: \"Shoots sharp ice arrows at the opponent\" -> \"Renamon rains sharp ice arrows over the target's area. Frostbite then deals 234 damage every second for 10 seconds to every enemy hit.\"",
+          "Skill Koyousetsu buff name: \"\" -> \"Frostbite\"",
+          "Skill Koyousetsu buff description: \"\" -> \"Frost bites into the target and deals damage every second.\""
+        ],
+        "dcoukr": [
+          "Stats.int: 0 -> 1500"
+        ],
+        "dyzu1et": [
+          "Stats.int: 0 -> 1500"
+        ],
+        "d1hc93zd": [
+          "Stats.int: 0 -> 2500"
+        ],
+        "d1ean2zk": [
+          "Stats.int: 0 -> 1500"
+        ],
+        "d18dz2g5": [
+          "Stats.int: 0 -> 1500"
+        ],
+        "d1es9yeq": [
+          "Stats.int: 0 -> 1800",
+          "Skill Dynas description: \"MedievalDukemon swings the magic lance Dynas in great sweeping arcs, hewing at the enemy with its axe head again and again.\" -> \"MedievalDukemon strikes with Dynas four times, charging each blow with power, and finishes with a leaping overhead smash that brings the axe head down on the enemy.\"",
+          "Skill Final Crest description: \"MedievalDukemon sweeps Dynas around him and thrusts out his open hand, loosing a gust of wind as sharp as a blade that cuts every enemy around the target.\" -> \"MedievalDukemon sweeps Dynas around him and thrusts out his open hand, loosing a blast as sharp as a blade that cuts every enemy around the target.\"",
+          "Skill Wyvern Unsealed description: \"MedievalDukemon drives the crystal of Dynas into the ground to free the wyvern sealed within, then leaps on its wings and brings the axe head crashing down on the enemy.\" -> \"MedievalDukemon cuts the enemy with a diagonal slash and a rising slash, whirls Dynas high above his head as the power sealed in its crystal gathers, then brings the axe head down in a crushing final strike.\"",
+          "Skill Rage of Wyvern description: \"MedievalDukemon hurls Dynas at the enemy and the wyvern sealed in its crystal bursts out in a storm of dragon energy over every enemy around the target, before the lance returns to his hand.\" -> \"MedievalDukemon plants Dynas in the ground before him and opens a portal at his back. The wyvern sealed in its crystal bursts out and breathes a torrent of dragon energy on the target while a storm swallows every enemy around it and explodes, then he pulls Dynas free.\"",
+          "Skill Whirlwind General description: \"MedievalDukemon raises Dynas and spreads his cape as a whirlwind rises around him, commanding the winds of Witchelny. Increases Skill Damage by 10% (+3% per Skill Level) and Attack Power by 1,549 (+327 per Skill Level) for 12 seconds.\" -> \"MedievalDukemon gathers power into Dynas and raises it with a flourish as a whirlwind erupts around him, commanding the winds of Witchelny. Increases Skill Damage by 10% (+3% per Skill Level) and Attack Power by 1,549 (+327 per Skill Level) for 12 seconds.\""
+        ],
+        "duuqeyk": [
+          "Stats.int: 0 -> 1800"
+        ],
+        "dc0oz5c": [
+          "Skill Dynas description: \"MedievalDukemon swings the magic lance Dynas in great sweeping arcs, hewing at the enemy with its axe head again and again.\" -> \"MedievalDukemon strikes with Dynas four times, charging each blow with power, and finishes with a leaping overhead smash that brings the axe head down on the enemy.\"",
+          "Skill Final Crest description: \"MedievalDukemon sweeps Dynas around him and thrusts out his open hand, loosing a gust of wind as sharp as a blade that cuts every enemy around the target.\" -> \"MedievalDukemon sweeps Dynas around him and thrusts out his open hand, loosing a blast as sharp as a blade that cuts every enemy around the target.\"",
+          "Skill Rage of Wyvern description: \"MedievalDukemon hurls Dynas at the enemy and the wyvern sealed in its crystal bursts out in a storm of dragon energy over every enemy around the target, before the lance returns to his hand.\" -> \"MedievalDukemon plants Dynas in the ground before him and opens a portal at his back. The wyvern sealed in its crystal bursts out and breathes a torrent of dragon energy on the target while a storm swallows every enemy around it and explodes, then he pulls Dynas free.\"",
+          "Skill Sorcery-Forged Armor description: \"The Witchelny sorcery forged into his armor flares around MedievalDukemon and hardens into a barrier. Reduces damage taken by 30%, gives a Shield of 6,899 (+2,181 per Skill Level) and increases Skill Damage by 10% (+2% per Skill Level) for 20 seconds.\" -> \"MedievalDukemon plants Dynas and raises his hand, and the Witchelny sorcery forged into his armor flares around him and hardens into a barrier. Reduces damage taken by 30%, gives a Shield of 6,899 (+2,181 per Skill Level) and increases Skill Damage by 10% (+2% per Skill Level) for 20 seconds.\""
+        ],
+        "d1z0chza": [
+          "Attack: 16036 -> 16707"
+        ],
+        "d1jvbsld": [
+          "HP: 27045 -> 25542",
+          "Attack: 6150 -> 5912",
+          "Stats.ds: 45043 -> 44567",
+          "Stats.defense: 871 -> 833",
+          "Skill Positron Laser base_dmg: 14774 -> 25582",
+          "Skill Positron Laser scaling: 1327 -> 2298",
+          "Skill Positron Laser cooldown: 7 -> 12.5",
+          "Skill Giga Death base_dmg: 45270 -> 52678"
+        ],
+        "d1wa5fpp": [
+          "Attack: 19286 -> 19957"
+        ]
+      },
+      "apiDiffs": [
+        {
+          "id": "d1ua3ze0",
+          "name": "Belial Vamdemon",
+          "lines": [
+            "Skill Pandemonium Ward description: \"Belial Vamdemon binds the party in a cloak of pandemonium, swelling their lifeforce while sin shrouds their flesh. Increases MaxHP by 438 (+140 per Skill Level) and increases Evasion by 3% (+0.42% per Skill Level) for 20 seconds.\" -> \"Belial Vamdemon binds the party in a cloak of pandemonium, sin knitting their flesh and quickening their strikes. Restores 5% of MaxHP, increases Attack Speed by 10% and reduces damage taken by 15% for 20 seconds.\"",
+            "Skill Pandemonium Ward buff description: \"Increases MaxHP by 438 (+140 per Skill Level) and increases Evasion by 3% (+0.42% per Skill Level) for 20 seconds.\" -> \"Restores 5% of MaxHP, increases Attack Speed by 10% and reduces damage taken by 15% for 20 seconds.\"",
+            "Skill Lord of Dread description: \"Belial Vamdemon imposes the will of the Lord of Dread upon the battlefield, mending allies with corrupted vitality and turning aside what cannot be denied. Reduces damage taken by 22%, restores 3050 HP (+976 per Skill Level), and restores 976 HP per tick for 20 seconds.\" -> \"Belial Vamdemon imposes the will of the Lord of Dread upon the battlefield, mending himself with corrupted vitality and turning aside what cannot be denied. Reduces damage taken by 22%, restores 3050 HP (+976 per Skill Level), and restores 1% of MaxHP every second for 20 seconds.\"",
+            "Skill Lord of Dread buff description: \"Reduces damage taken by 22%, restores 3050 HP (+976 per Skill Level), and restores 976 HP per tick for 20 seconds.\" -> \"Reduces damage taken by 22%, restores 3050 HP (+976 per Skill Level), and restores 1% of MaxHP every second for 20 seconds.\""
+          ]
+        },
+        {
+          "id": "d1xkgxtr",
+          "name": "Renamon",
+          "lines": [
+            "Skill Touhakken description: \"Copies your body to attack the opponent\" -> \"Renamon hurls a foxfire comet of ice at the target. Frostbite then deals 81 damage every second for 10 seconds.\"",
+            "Skill Touhakken buff name: \"\" -> \"Frostbite\"",
+            "Skill Touhakken buff description: \"\" -> \"Frost bites into the target and deals damage every second.\"",
+            "Skill Touhakken buff duration: 0 -> 10",
+            "Skill Koyousetsu cast_time: 3.3 -> 1.667",
+            "Skill Koyousetsu description: \"Shoots sharp ice arrows at the opponent\" -> \"Renamon rains sharp ice arrows over the target's area. Frostbite then deals 234 damage every second for 10 seconds to every enemy hit.\"",
+            "Skill Koyousetsu buff name: \"\" -> \"Frostbite\"",
+            "Skill Koyousetsu buff description: \"\" -> \"Frost bites into the target and deals damage every second.\""
+          ]
+        },
+        {
+          "id": "dcoukr",
+          "name": "Omegamon Alter-S",
+          "lines": [
+            "Stats.int: 0 -> 1500"
+          ]
+        },
+        {
+          "id": "dyzu1et",
+          "name": "Dukemon(Realized)",
+          "lines": [
+            "Stats.int: 0 -> 1500"
+          ]
+        },
+        {
+          "id": "d1hc93zd",
+          "name": "Fanglongmon",
+          "lines": [
+            "Stats.int: 0 -> 2500"
+          ]
+        },
+        {
+          "id": "d1ean2zk",
+          "name": "Fanglongmon(Sealed)",
+          "lines": [
+            "Stats.int: 0 -> 1500"
+          ]
+        },
+        {
+          "id": "d18dz2g5",
+          "name": "Mervamon(Sealed)",
+          "lines": [
+            "Stats.int: 0 -> 1500"
+          ]
+        },
+        {
+          "id": "d1es9yeq",
+          "name": "MedievalDukemon",
+          "lines": [
+            "Stats.int: 0 -> 1800",
+            "Skill Dynas description: \"MedievalDukemon swings the magic lance Dynas in great sweeping arcs, hewing at the enemy with its axe head again and again.\" -> \"MedievalDukemon strikes with Dynas four times, charging each blow with power, and finishes with a leaping overhead smash that brings the axe head down on the enemy.\"",
+            "Skill Final Crest description: \"MedievalDukemon sweeps Dynas around him and thrusts out his open hand, loosing a gust of wind as sharp as a blade that cuts every enemy around the target.\" -> \"MedievalDukemon sweeps Dynas around him and thrusts out his open hand, loosing a blast as sharp as a blade that cuts every enemy around the target.\"",
+            "Skill Wyvern Unsealed description: \"MedievalDukemon drives the crystal of Dynas into the ground to free the wyvern sealed within, then leaps on its wings and brings the axe head crashing down on the enemy.\" -> \"MedievalDukemon cuts the enemy with a diagonal slash and a rising slash, whirls Dynas high above his head as the power sealed in its crystal gathers, then brings the axe head down in a crushing final strike.\"",
+            "Skill Rage of Wyvern description: \"MedievalDukemon hurls Dynas at the enemy and the wyvern sealed in its crystal bursts out in a storm of dragon energy over every enemy around the target, before the lance returns to his hand.\" -> \"MedievalDukemon plants Dynas in the ground before him and opens a portal at his back. The wyvern sealed in its crystal bursts out and breathes a torrent of dragon energy on the target while a storm swallows every enemy around it and explodes, then he pulls Dynas free.\"",
+            "Skill Whirlwind General description: \"MedievalDukemon raises Dynas and spreads his cape as a whirlwind rises around him, commanding the winds of Witchelny. Increases Skill Damage by 10% (+3% per Skill Level) and Attack Power by 1,549 (+327 per Skill Level) for 12 seconds.\" -> \"MedievalDukemon gathers power into Dynas and raises it with a flourish as a whirlwind erupts around him, commanding the winds of Witchelny. Increases Skill Damage by 10% (+3% per Skill Level) and Attack Power by 1,549 (+327 per Skill Level) for 12 seconds.\""
+          ]
+        },
+        {
+          "id": "duuqeyk",
+          "name": "Mervamon",
+          "lines": [
+            "Stats.int: 0 -> 1800"
+          ]
+        },
+        {
+          "id": "dc0oz5c",
+          "name": "MedievalDukemon",
+          "lines": [
+            "Skill Dynas description: \"MedievalDukemon swings the magic lance Dynas in great sweeping arcs, hewing at the enemy with its axe head again and again.\" -> \"MedievalDukemon strikes with Dynas four times, charging each blow with power, and finishes with a leaping overhead smash that brings the axe head down on the enemy.\"",
+            "Skill Final Crest description: \"MedievalDukemon sweeps Dynas around him and thrusts out his open hand, loosing a gust of wind as sharp as a blade that cuts every enemy around the target.\" -> \"MedievalDukemon sweeps Dynas around him and thrusts out his open hand, loosing a blast as sharp as a blade that cuts every enemy around the target.\"",
+            "Skill Rage of Wyvern description: \"MedievalDukemon hurls Dynas at the enemy and the wyvern sealed in its crystal bursts out in a storm of dragon energy over every enemy around the target, before the lance returns to his hand.\" -> \"MedievalDukemon plants Dynas in the ground before him and opens a portal at his back. The wyvern sealed in its crystal bursts out and breathes a torrent of dragon energy on the target while a storm swallows every enemy around it and explodes, then he pulls Dynas free.\"",
+            "Skill Sorcery-Forged Armor description: \"The Witchelny sorcery forged into his armor flares around MedievalDukemon and hardens into a barrier. Reduces damage taken by 30%, gives a Shield of 6,899 (+2,181 per Skill Level) and increases Skill Damage by 10% (+2% per Skill Level) for 20 seconds.\" -> \"MedievalDukemon plants Dynas and raises his hand, and the Witchelny sorcery forged into his armor flares around him and hardens into a barrier. Reduces damage taken by 30%, gives a Shield of 6,899 (+2,181 per Skill Level) and increases Skill Damage by 10% (+2% per Skill Level) for 20 seconds.\""
+          ]
+        },
+        {
+          "id": "d1z0chza",
+          "name": "Sakuyamon Miko Mode(Sealed)",
+          "lines": [
+            "Attack: 16036 -> 16707"
+          ]
+        },
+        {
+          "id": "d1jvbsld",
+          "name": "Imperialdramon Paladin Mode(Awakened)",
+          "lines": [
+            "HP: 27045 -> 25542",
+            "Attack: 6150 -> 5912",
+            "Stats.ds: 45043 -> 44567",
+            "Stats.defense: 871 -> 833",
+            "Skill Positron Laser base_dmg: 14774 -> 25582",
+            "Skill Positron Laser scaling: 1327 -> 2298",
+            "Skill Positron Laser cooldown: 7 -> 12.5",
+            "Skill Giga Death base_dmg: 45270 -> 52678"
+          ]
+        },
+        {
+          "id": "d1wa5fpp",
+          "name": "Sakuyamon Miko Mode",
+          "lines": [
+            "Attack: 19286 -> 19957"
+          ]
+        }
+      ],
+      "summary": {
+        "finishedAt": "2026-12-18T04:14:35.809Z",
+        "mode": "force",
+        "refreshedCount": 571,
+        "dpsUp": [
+          {
+            "id": "d1xkgxtr",
+            "name": "Renamon",
+            "role": "Support",
+            "before": 2626.6447823072644,
+            "after": 2792.2139123721286,
+            "delta": 165.5691300648641
+          },
+          {
+            "id": "dcoukr",
+            "name": "Omegamon Alter-S",
+            "role": "Melee DPS",
+            "before": 156093.07827682505,
+            "after": 170205.8303338738,
+            "delta": 14112.752057048754
+          },
+          {
+            "id": "dyzu1et",
+            "name": "Dukemon(Realized)",
+            "role": "Melee DPS",
+            "before": 201609.54530327418,
+            "after": 219534.45139745696,
+            "delta": 17924.906094182777
+          },
+          {
+            "id": "d1hc93zd",
+            "name": "Fanglongmon",
+            "role": "Melee DPS",
+            "before": 368492.8882826495,
+            "after": 409518.70109053113,
+            "delta": 41025.81280788162
+          },
+          {
+            "id": "d1ean2zk",
+            "name": "Fanglongmon(Sealed)",
+            "role": "Melee DPS",
+            "before": 262685.31731643615,
+            "after": 281428.489701605,
+            "delta": 18743.172385168844
+          },
+          {
+            "id": "d18dz2g5",
+            "name": "Mervamon(Sealed)",
+            "role": "Melee DPS",
+            "before": 121878.43931121082,
+            "after": 133128.77523138802,
+            "delta": 11250.335920177196
+          },
+          {
+            "id": "d1es9yeq",
+            "name": "MedievalDukemon",
+            "role": "Melee DPS",
+            "before": 154972.49178822432,
+            "after": 170251.06844059195,
+            "delta": 15278.576652367628
+          },
+          {
+            "id": "duuqeyk",
+            "name": "Mervamon",
+            "role": "Melee DPS",
+            "before": 260804.08831307502,
+            "after": 278580.38434831734,
+            "delta": 17776.296035242325
+          },
+          {
+            "id": "d1z0chza",
+            "name": "Sakuyamon Miko Mode(Sealed)",
+            "role": "Ranged DPS",
+            "before": 145957.84629613467,
+            "after": 146674.79314052706,
+            "delta": 716.9468443923979
+          },
+          {
+            "id": "d1wa5fpp",
+            "name": "Sakuyamon Miko Mode",
+            "role": "Ranged DPS",
+            "before": 218406.3719097132,
+            "after": 219146.98876663108,
+            "delta": 740.6168569178844
+          }
+        ],
+        "dpsDown": [
+          {
+            "id": "d1jvbsld",
+            "name": "Imperialdramon Paladin Mode(Awakened)",
+            "role": "Caster",
+            "before": 197002.2293825799,
+            "after": 191335.10079791656,
+            "delta": -5667.128584663355
+          }
+        ],
+        "dpsNew": [
+          {
+            "id": "d1eewo31",
+            "name": "Dukemon Crimson Mode(Realized)",
+            "role": "Hybrid",
+            "after": 111157.8253383078
+          },
+          {
+            "id": "dqo7jbd",
+            "name": "Dukemon Crimson Mode(Sealed)",
+            "role": "Hybrid",
+            "after": 83726.8811650329
+          },
+          {
+            "id": "dqrg16y",
+            "name": "Kuwagamon",
+            "role": "None",
+            "after": 1215.306375555556
+          },
+          {
+            "id": "dur84ce",
+            "name": "Kuzuhamon Miko Mode",
+            "role": "Caster",
+            "after": 196774.30118402102
+          },
+          {
+            "id": "d1rdn22s",
+            "name": "Kuzuhamon Miko Mode(Sealed)",
+            "role": "Caster",
+            "after": 179645.29451721496
+          },
+          {
+            "id": "d1mtyzs7",
+            "name": "PileVolcamon",
+            "role": "None",
+            "after": 6093.971511111095
+          },
+          {
+            "id": "d1karibs",
+            "name": "Scorpiomon",
+            "role": "None",
+            "after": 2024.4624446666667
+          },
+          {
+            "id": "dwk1024",
+            "name": "Titamon",
+            "role": "Tank",
+            "after": 88532.32098488887
+          },
+          {
+            "id": "dve6unw",
+            "name": "Titamon(Sealed)",
+            "role": "Tank",
+            "after": 80539.89637777784
+          },
+          {
+            "id": "d1qb1izd",
+            "name": "Volcamon",
+            "role": "None",
+            "after": 7906.368887333346
+          },
+          {
+            "id": "d159ikl",
+            "name": "Vulcanusmon",
+            "role": "Support",
+            "after": 65036.33888266663
+          },
+          {
+            "id": "dkkrl7d",
+            "name": "Vulcanusmon(Sealed)",
+            "role": "Support",
+            "after": 41256.73069199996
+          },
+          {
+            "id": "d9c2upx",
+            "name": "Dukemon Crimson Mode(Realized)",
+            "role": "Caster",
+            "after": 185244.64801213486
+          },
+          {
+            "id": "d1mqw1ab",
+            "name": "Dukemon Crimson Mode(Sealed)",
+            "role": "Caster",
+            "after": 160962.58045794413
+          },
+          {
+            "id": "d10dzx7p",
+            "name": "Kuzuhamon Miko Mode",
+            "role": "Support",
+            "after": 60554.263672777764
+          },
+          {
+            "id": "djt1nyb",
+            "name": "Kuzuhamon Miko Mode(Sealed)",
+            "role": "Support",
+            "after": 38236.324711333335
+          },
+          {
+            "id": "d3vntd7",
+            "name": "Titamon",
+            "role": "Melee DPS",
+            "after": 212722.02373715537
+          },
+          {
+            "id": "d1ge683g",
+            "name": "Titamon(Sealed)",
+            "role": "Melee DPS",
+            "after": 139312.37510687739
+          },
+          {
+            "id": "d5sgnfp",
+            "name": "Vulcanusmon",
+            "role": "Tank",
+            "after": 115394.335996462
+          },
+          {
+            "id": "du1pu30",
+            "name": "Vulcanusmon(Sealed)",
+            "role": "Tank",
+            "after": 97657.55548577734
+          }
+        ],
+        "tankUp": [
+          {
+            "id": "d1ua3ze0",
+            "name": "Belial Vamdemon",
+            "role": "Tank",
+            "before": 3.5418575265357926,
+            "after": 3.6470049370465616,
+            "delta": 0.10514741051076903
+          }
+        ],
+        "tankDown": [],
+        "tankNew": [
+          {
+            "id": "dwk1024",
+            "name": "Titamon",
+            "role": "Tank",
+            "after": 3.8082428563859443
+          },
+          {
+            "id": "dve6unw",
+            "name": "Titamon(Sealed)",
+            "role": "Tank",
+            "after": 3.6276245291116958
+          },
+          {
+            "id": "d5sgnfp",
+            "name": "Vulcanusmon",
+            "role": "Tank",
+            "after": 4.1669544325419485
+          },
+          {
+            "id": "du1pu30",
+            "name": "Vulcanusmon(Sealed)",
+            "role": "Tank",
+            "after": 3.9863361052677
+          }
+        ],
+        "healerUp": [
+          {
+            "id": "d1xkgxtr",
+            "name": "Renamon",
+            "role": "Support",
+            "before": 5.258818276393917,
+            "after": 5.291346313117225,
+            "delta": 0.03252803672330806
+          }
+        ],
+        "healerDown": [],
+        "healerNew": [
+          {
+            "id": "d159ikl",
+            "name": "Vulcanusmon",
+            "role": "Support",
+            "after": 6.531230740002696
+          },
+          {
+            "id": "dkkrl7d",
+            "name": "Vulcanusmon(Sealed)",
+            "role": "Support",
+            "after": 6.296347378281332
+          },
+          {
+            "id": "d10dzx7p",
+            "name": "Kuzuhamon Miko Mode",
+            "role": "Support",
+            "after": 6.693055380571723
+          },
+          {
+            "id": "djt1nyb",
+            "name": "Kuzuhamon Miko Mode(Sealed)",
+            "role": "Support",
+            "after": 6.368411989482199
+          }
+        ],
+        "statusChanges": [
+          {
+            "id": "d1eewo31",
+            "name": "Dukemon Crimson Mode(Realized)",
+            "role": "Hybrid",
+            "to": "complete"
+          },
+          {
+            "id": "dqo7jbd",
+            "name": "Dukemon Crimson Mode(Sealed)",
+            "role": "Hybrid",
+            "to": "complete"
+          },
+          {
+            "id": "dqrg16y",
+            "name": "Kuwagamon",
+            "role": "None",
+            "to": "complete"
+          },
+          {
+            "id": "dur84ce",
+            "name": "Kuzuhamon Miko Mode",
+            "role": "Caster",
+            "to": "complete"
+          },
+          {
+            "id": "d1rdn22s",
+            "name": "Kuzuhamon Miko Mode(Sealed)",
+            "role": "Caster",
+            "to": "complete"
+          },
+          {
+            "id": "d1mtyzs7",
+            "name": "PileVolcamon",
+            "role": "None",
+            "to": "incomplete"
+          },
+          {
+            "id": "d1karibs",
+            "name": "Scorpiomon",
+            "role": "None",
+            "to": "complete"
+          },
+          {
+            "id": "dwk1024",
+            "name": "Titamon",
+            "role": "Tank",
+            "to": "complete"
+          },
+          {
+            "id": "dve6unw",
+            "name": "Titamon(Sealed)",
+            "role": "Tank",
+            "to": "complete"
+          },
+          {
+            "id": "d1qb1izd",
+            "name": "Volcamon",
+            "role": "None",
+            "to": "complete"
+          },
+          {
+            "id": "d159ikl",
+            "name": "Vulcanusmon",
+            "role": "Support",
+            "to": "complete"
+          },
+          {
+            "id": "dkkrl7d",
+            "name": "Vulcanusmon(Sealed)",
+            "role": "Support",
+            "to": "complete"
+          },
+          {
+            "id": "d9c2upx",
+            "name": "Dukemon Crimson Mode(Realized)",
+            "role": "Caster",
+            "to": "complete"
+          },
+          {
+            "id": "d1mqw1ab",
+            "name": "Dukemon Crimson Mode(Sealed)",
+            "role": "Caster",
+            "to": "complete"
+          },
+          {
+            "id": "d10dzx7p",
+            "name": "Kuzuhamon Miko Mode",
+            "role": "Support",
+            "to": "complete"
+          },
+          {
+            "id": "djt1nyb",
+            "name": "Kuzuhamon Miko Mode(Sealed)",
+            "role": "Support",
+            "to": "complete"
+          },
+          {
+            "id": "d3vntd7",
+            "name": "Titamon",
+            "role": "Melee DPS",
+            "to": "complete"
+          },
+          {
+            "id": "d1ge683g",
+            "name": "Titamon(Sealed)",
+            "role": "Melee DPS",
+            "to": "complete"
+          },
+          {
+            "id": "d5sgnfp",
+            "name": "Vulcanusmon",
+            "role": "Tank",
+            "to": "complete"
+          },
+          {
+            "id": "du1pu30",
+            "name": "Vulcanusmon(Sealed)",
+            "role": "Tank",
+            "to": "complete"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-17T21:57:40.349Z-wxql82",
       "finishedAt": "2026-12-17T21:57:40.349Z",
@@ -6125,32 +6794,6 @@
       "apiDiffs": [],
       "summary": {
         "finishedAt": "2026-10-27T22:01:22.639Z",
-        "mode": "force",
-        "refreshedCount": 522,
-        "dpsUp": [],
-        "dpsDown": [],
-        "dpsNew": [],
-        "tankUp": [],
-        "tankDown": [],
-        "tankNew": [],
-        "healerUp": [],
-        "healerDown": [],
-        "healerNew": [],
-        "statusChanges": []
-      }
-    },
-    {
-      "id": "2026-10-27T17:40:13.105Z-s04cdl",
-      "finishedAt": "2026-10-27T17:40:13.105Z",
-      "mode": "force",
-      "refreshedCount": 522,
-      "apiCount": 0,
-      "tierCount": 0,
-      "sampleDigimon": [],
-      "apiDiffById": {},
-      "apiDiffs": [],
-      "summary": {
-        "finishedAt": "2026-10-27T17:40:13.105Z",
         "mode": "force",
         "refreshedCount": 522,
         "dpsUp": [],
