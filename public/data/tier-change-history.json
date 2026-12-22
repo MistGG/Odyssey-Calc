@@ -1,6 +1,549 @@
 {
-  "updated_at": "2026-12-22T13:43:17.230Z",
+  "updated_at": "2026-12-22T22:57:08.653Z",
   "runs": [
+    {
+      "id": "2026-12-22T22:57:08.696Z-cso1gj",
+      "finishedAt": "2026-12-22T22:57:08.696Z",
+      "mode": "force",
+      "refreshedCount": 582,
+      "apiCount": 11,
+      "tierCount": 22,
+      "sampleDigimon": [
+        {
+          "id": "dqt9ot4",
+          "name": "Alphamon Ouryuken(Royal Knight X)",
+          "cause": "api"
+        },
+        {
+          "id": "d1918ice",
+          "name": "BeelStarmon X",
+          "cause": "api"
+        },
+        {
+          "id": "dho03vf",
+          "name": "BeelStarmon X(Sealed)",
+          "cause": "api"
+        },
+        {
+          "id": "d16yov8v",
+          "name": "Gaioumon",
+          "cause": "api"
+        },
+        {
+          "id": "dquqadj",
+          "name": "Gaioumon Itto Mode (SSS)",
+          "cause": "api"
+        },
+        {
+          "id": "d45wx37",
+          "name": "Gaioumon: Itto Mode",
+          "cause": "api"
+        },
+        {
+          "id": "db2bhiq",
+          "name": "Jesmon GX (SSS)",
+          "cause": "api"
+        },
+        {
+          "id": "d1cvojve",
+          "name": "Mamemon X",
+          "cause": "api"
+        },
+        {
+          "id": "d9d1qoi",
+          "name": "Omegamon X(Royal Knight X)",
+          "cause": "api"
+        },
+        {
+          "id": "dbnm0me",
+          "name": "Alphamon Ouryuken(Royal Knight X)",
+          "cause": "api"
+        },
+        {
+          "id": "d18u0e39",
+          "name": "Omegamon X(Royal Knight X)",
+          "cause": "api"
+        },
+        {
+          "id": "d89gux7",
+          "name": "DoruGreymon",
+          "cause": "api"
+        }
+      ],
+      "apiDiffById": {
+        "d89gux7": [
+          "Skill Bloody Tower cast_time: 3 -> 1.5",
+          "Skill Metal Meteor cast_time: 3.3 -> 1.667",
+          "Skill Doru Annihilator cast_time: 2.6 -> 1.667",
+          "Skill Steel Dragon Roar cast_time: 0 -> 1.9"
+        ],
+        "d1ql4gn6": [
+          "Skill Dash Metal cast_time: 1.6 -> 1.667",
+          "Skill Metal Cannon cast_time: 2.6 -> 1.333",
+          "Skill Old Interface cast_time: 1 -> 1.5",
+          "Skill Metal Stamp cast_time: 1 -> 1.333"
+        ],
+        "dbzt6ro": [
+          "Skill Dash Metal cast_time: 1.6 -> 1.667",
+          "Skill Metal Cannon cast_time: 2.6 -> 1.333",
+          "Skill Old Interface cast_time: 1 -> 1.5",
+          "Skill Metal Stamp cast_time: 1 -> 1.333"
+        ],
+        "d1hxpawa": [
+          "Skill Dash Metal cast_time: 1.6 -> 1.667",
+          "Skill Metal Cannon cast_time: 2.6 -> 1.333",
+          "Skill Old Interface cast_time: 1 -> 1.5",
+          "Skill Metal Stamp cast_time: 1 -> 1.333"
+        ],
+        "d153jub0": [
+          "Skill Ambush Crunch cast_time: 2.6 -> 1.333",
+          "Skill Crash Charge cast_time: 3.3 -> 1.667",
+          "Skill Predator's Dive cast_time: 2.6 -> 1.9",
+          "Skill Ambush Laceration cast_time: 3.3 -> 1.667"
+        ],
+        "d1n23dww": [
+          "Skill Positron Laser base_dmg: 133027 -> 139700",
+          "Skill Positron Laser scaling: 15964 -> 16760",
+          "Skill Giga Death base_dmg: 195108 -> 210700",
+          "Skill Giga Death scaling: 23414 -> 25280",
+          "Skill Heavenly Light base_dmg: 212845 -> 229900",
+          "Skill Heavenly Light scaling: 25541 -> 27590",
+          "Skill Omega Blade base_dmg: 567587 -> 613000",
+          "Skill Omega Blade scaling: 68111 -> 73560"
+        ],
+        "d1hc93zd": [
+          "Skill Volcanic Seal base_dmg: 88712 -> 106500",
+          "Skill Volcanic Seal scaling: 10646 -> 12780",
+          "Skill Magma Geyser Bite base_dmg: 138180 -> 172700",
+          "Skill Magma Geyser Bite scaling: 16584 -> 20730",
+          "Skill Meteor base_dmg: 170098 -> 212600",
+          "Skill Meteor scaling: 20412 -> 25510",
+          "Skill Grand Meteor base_dmg: 665724 -> 798900",
+          "Skill Grand Meteor scaling: 79886 -> 95870"
+        ],
+        "d1f8dl9s": [
+          "Skill Tidal Trident base_dmg: 47114 -> 51800",
+          "Skill Tidal Trident scaling: 5654 -> 6220",
+          "Skill Tsunami Break base_dmg: 78278 -> 87700",
+          "Skill Tsunami Break scaling: 9393 -> 10520",
+          "Skill Maelstrom Plunge base_dmg: 96359 -> 107900",
+          "Skill Maelstrom Plunge scaling: 11563 -> 12950",
+          "Skill Tidal Judgement base_dmg: 550954 -> 595000",
+          "Skill Tidal Judgement scaling: 66115 -> 71400"
+        ],
+        "duuqeyk": [
+          "Skill Hebi Punch base_dmg: 34847 -> 66200",
+          "Skill Hebi Punch scaling: 4179 -> 7940",
+          "Skill Olympia Kai base_dmg: 49432 -> 98900",
+          "Skill Olympia Kai scaling: 5932 -> 11870",
+          "Skill Final Strike Roll base_dmg: 60413 -> 126900",
+          "Skill Final Strike Roll scaling: 7251 -> 15230",
+          "Skill Madness Merry-Go-Round DX base_dmg: 621895 -> 715200",
+          "Skill Madness Merry-Go-Round DX scaling: 62189 -> 71520"
+        ],
+        "d3vntd7": [
+          "Skill Konpaku Shingeki base_dmg: 39693 -> 44500",
+          "Skill Konpaku Shingeki scaling: 7144 -> 8010",
+          "Skill Genjin Mukon base_dmg: 56323 -> 63100",
+          "Skill Genjin Mukon scaling: 10138 -> 11360",
+          "Skill Annihilation Slash base_dmg: 68843 -> 77100",
+          "Skill Annihilation Slash scaling: 12391 -> 13880",
+          "Skill Koou Meigun base_dmg: 474725 -> 512700",
+          "Skill Koou Meigun scaling: 56968 -> 61530"
+        ],
+        "dx6smvo": [
+          "Skill Knuckle Mode: Seiken Meppa base_dmg: 47207 -> 51900",
+          "Skill Knuckle Mode: Seiken Meppa scaling: 5665 -> 6230",
+          "Skill Shield Mode: Un Pour Tous base_dmg: 77893 -> 93500",
+          "Skill Shield Mode: Un Pour Tous scaling: 9347 -> 11220",
+          "Skill Sword Mode: Tekken Seibai base_dmg: 122746 -> 141200",
+          "Skill Sword Mode: Tekken Seibai scaling: 14730 -> 16940",
+          "Skill Knights' Intruder base_dmg: 542898 -> 608000",
+          "Skill Knights' Intruder scaling: 65148 -> 72960"
+        ]
+      },
+      "apiDiffs": [
+        {
+          "id": "d89gux7",
+          "name": "DoruGreymon",
+          "lines": [
+            "Skill Bloody Tower cast_time: 3 -> 1.5",
+            "Skill Metal Meteor cast_time: 3.3 -> 1.667",
+            "Skill Doru Annihilator cast_time: 2.6 -> 1.667",
+            "Skill Steel Dragon Roar cast_time: 0 -> 1.9"
+          ]
+        },
+        {
+          "id": "d1ql4gn6",
+          "name": "Dorumon",
+          "lines": [
+            "Skill Dash Metal cast_time: 1.6 -> 1.667",
+            "Skill Metal Cannon cast_time: 2.6 -> 1.333",
+            "Skill Old Interface cast_time: 1 -> 1.5",
+            "Skill Metal Stamp cast_time: 1 -> 1.333"
+          ]
+        },
+        {
+          "id": "dbzt6ro",
+          "name": "Dorumon",
+          "lines": [
+            "Skill Dash Metal cast_time: 1.6 -> 1.667",
+            "Skill Metal Cannon cast_time: 2.6 -> 1.333",
+            "Skill Old Interface cast_time: 1 -> 1.5",
+            "Skill Metal Stamp cast_time: 1 -> 1.333"
+          ]
+        },
+        {
+          "id": "d1hxpawa",
+          "name": "Dorumon",
+          "lines": [
+            "Skill Dash Metal cast_time: 1.6 -> 1.667",
+            "Skill Metal Cannon cast_time: 2.6 -> 1.333",
+            "Skill Old Interface cast_time: 1 -> 1.5",
+            "Skill Metal Stamp cast_time: 1 -> 1.333"
+          ]
+        },
+        {
+          "id": "d153jub0",
+          "name": "RaptorDramon",
+          "lines": [
+            "Skill Ambush Crunch cast_time: 2.6 -> 1.333",
+            "Skill Crash Charge cast_time: 3.3 -> 1.667",
+            "Skill Predator's Dive cast_time: 2.6 -> 1.9",
+            "Skill Ambush Laceration cast_time: 3.3 -> 1.667"
+          ]
+        },
+        {
+          "id": "d1n23dww",
+          "name": "Imperialdramon Paladin Mode(Awakened)",
+          "lines": [
+            "Skill Positron Laser base_dmg: 133027 -> 139700",
+            "Skill Positron Laser scaling: 15964 -> 16760",
+            "Skill Giga Death base_dmg: 195108 -> 210700",
+            "Skill Giga Death scaling: 23414 -> 25280",
+            "Skill Heavenly Light base_dmg: 212845 -> 229900",
+            "Skill Heavenly Light scaling: 25541 -> 27590",
+            "Skill Omega Blade base_dmg: 567587 -> 613000",
+            "Skill Omega Blade scaling: 68111 -> 73560"
+          ]
+        },
+        {
+          "id": "d1hc93zd",
+          "name": "Fanglongmon",
+          "lines": [
+            "Skill Volcanic Seal base_dmg: 88712 -> 106500",
+            "Skill Volcanic Seal scaling: 10646 -> 12780",
+            "Skill Magma Geyser Bite base_dmg: 138180 -> 172700",
+            "Skill Magma Geyser Bite scaling: 16584 -> 20730",
+            "Skill Meteor base_dmg: 170098 -> 212600",
+            "Skill Meteor scaling: 20412 -> 25510",
+            "Skill Grand Meteor base_dmg: 665724 -> 798900",
+            "Skill Grand Meteor scaling: 79886 -> 95870"
+          ]
+        },
+        {
+          "id": "d1f8dl9s",
+          "name": "Neptunemon",
+          "lines": [
+            "Skill Tidal Trident base_dmg: 47114 -> 51800",
+            "Skill Tidal Trident scaling: 5654 -> 6220",
+            "Skill Tsunami Break base_dmg: 78278 -> 87700",
+            "Skill Tsunami Break scaling: 9393 -> 10520",
+            "Skill Maelstrom Plunge base_dmg: 96359 -> 107900",
+            "Skill Maelstrom Plunge scaling: 11563 -> 12950",
+            "Skill Tidal Judgement base_dmg: 550954 -> 595000",
+            "Skill Tidal Judgement scaling: 66115 -> 71400"
+          ]
+        },
+        {
+          "id": "duuqeyk",
+          "name": "Mervamon",
+          "lines": [
+            "Skill Hebi Punch base_dmg: 34847 -> 66200",
+            "Skill Hebi Punch scaling: 4179 -> 7940",
+            "Skill Olympia Kai base_dmg: 49432 -> 98900",
+            "Skill Olympia Kai scaling: 5932 -> 11870",
+            "Skill Final Strike Roll base_dmg: 60413 -> 126900",
+            "Skill Final Strike Roll scaling: 7251 -> 15230",
+            "Skill Madness Merry-Go-Round DX base_dmg: 621895 -> 715200",
+            "Skill Madness Merry-Go-Round DX scaling: 62189 -> 71520"
+          ]
+        },
+        {
+          "id": "d3vntd7",
+          "name": "Titamon",
+          "lines": [
+            "Skill Konpaku Shingeki base_dmg: 39693 -> 44500",
+            "Skill Konpaku Shingeki scaling: 7144 -> 8010",
+            "Skill Genjin Mukon base_dmg: 56323 -> 63100",
+            "Skill Genjin Mukon scaling: 10138 -> 11360",
+            "Skill Annihilation Slash base_dmg: 68843 -> 77100",
+            "Skill Annihilation Slash scaling: 12391 -> 13880",
+            "Skill Koou Meigun base_dmg: 474725 -> 512700",
+            "Skill Koou Meigun scaling: 56968 -> 61530"
+          ]
+        },
+        {
+          "id": "dx6smvo",
+          "name": "Jesmon GX",
+          "lines": [
+            "Skill Knuckle Mode: Seiken Meppa base_dmg: 47207 -> 51900",
+            "Skill Knuckle Mode: Seiken Meppa scaling: 5665 -> 6230",
+            "Skill Shield Mode: Un Pour Tous base_dmg: 77893 -> 93500",
+            "Skill Shield Mode: Un Pour Tous scaling: 9347 -> 11220",
+            "Skill Sword Mode: Tekken Seibai base_dmg: 122746 -> 141200",
+            "Skill Sword Mode: Tekken Seibai scaling: 14730 -> 16940",
+            "Skill Knights' Intruder base_dmg: 542898 -> 608000",
+            "Skill Knights' Intruder scaling: 65148 -> 72960"
+          ]
+        }
+      ],
+      "summary": {
+        "finishedAt": "2026-12-22T22:57:08.696Z",
+        "mode": "force",
+        "refreshedCount": 582,
+        "dpsUp": [
+          {
+            "id": "d89gux7",
+            "name": "DoruGreymon",
+            "role": "Melee DPS",
+            "before": 14767.027147239418,
+            "after": 17391.931153880025,
+            "delta": 2624.904006640607
+          },
+          {
+            "id": "d1ql4gn6",
+            "name": "Dorumon",
+            "role": "Ranged DPS",
+            "before": 4673.074822612176,
+            "after": 4830.45582582693,
+            "delta": 157.38100321475395
+          },
+          {
+            "id": "dbzt6ro",
+            "name": "Dorumon",
+            "role": "Ranged DPS",
+            "before": 4247.96866545424,
+            "after": 4384.892083875646,
+            "delta": 136.9234184214056
+          },
+          {
+            "id": "d1hxpawa",
+            "name": "Dorumon",
+            "role": "Ranged DPS",
+            "before": 4658.676781930256,
+            "after": 4814.966816658903,
+            "delta": 156.2900347286468
+          },
+          {
+            "id": "d153jub0",
+            "name": "RaptorDramon",
+            "role": "Melee DPS",
+            "before": 6216.077345776597,
+            "after": 8656.294276463153,
+            "delta": 2440.216930686556
+          },
+          {
+            "id": "d1n23dww",
+            "name": "Imperialdramon Paladin Mode(Awakened)",
+            "role": "Melee DPS",
+            "before": 146996.35099901544,
+            "after": 156770.34163358872,
+            "delta": 9773.990634573274
+          },
+          {
+            "id": "d1hc93zd",
+            "name": "Fanglongmon",
+            "role": "Melee DPS",
+            "before": 409518.70109053113,
+            "after": 502592.5950953543,
+            "delta": 93073.89400482317
+          },
+          {
+            "id": "d1f8dl9s",
+            "name": "Neptunemon",
+            "role": "Melee DPS",
+            "before": 376185.74113535456,
+            "after": 412813.51458827534,
+            "delta": 36627.77345292078
+          },
+          {
+            "id": "duuqeyk",
+            "name": "Mervamon",
+            "role": "Melee DPS",
+            "before": 278580.38434831734,
+            "after": 434809.0036130629,
+            "delta": 156228.61926474556
+          },
+          {
+            "id": "d3vntd7",
+            "name": "Titamon",
+            "role": "Melee DPS",
+            "before": 212722.02373715537,
+            "after": 233844.9920105786,
+            "delta": 21122.968273423234
+          },
+          {
+            "id": "dx6smvo",
+            "name": "Jesmon GX",
+            "role": "Melee DPS",
+            "before": 225179.96982073408,
+            "after": 252807.7876344092,
+            "delta": 27627.817813675123
+          }
+        ],
+        "dpsDown": [],
+        "dpsNew": [
+          {
+            "id": "dqt9ot4",
+            "name": "Alphamon Ouryuken(Royal Knight X)",
+            "role": "Melee DPS",
+            "after": 320447.69918765104
+          },
+          {
+            "id": "d1918ice",
+            "name": "BeelStarmon X",
+            "role": "Ranged DPS",
+            "after": 191760.73308031418
+          },
+          {
+            "id": "dho03vf",
+            "name": "BeelStarmon X(Sealed)",
+            "role": "Ranged DPS",
+            "after": 132850.7226239823
+          },
+          {
+            "id": "d16yov8v",
+            "name": "Gaioumon",
+            "role": "Melee DPS",
+            "after": 252526.10819811976
+          },
+          {
+            "id": "dquqadj",
+            "name": "Gaioumon Itto Mode (SSS)",
+            "role": "Melee DPS",
+            "after": 451688.85499224305
+          },
+          {
+            "id": "d45wx37",
+            "name": "Gaioumon: Itto Mode",
+            "role": "Melee DPS",
+            "after": 381263.67835958203
+          },
+          {
+            "id": "db2bhiq",
+            "name": "Jesmon GX (SSS)",
+            "role": "Melee DPS",
+            "after": 272127.0666284079
+          },
+          {
+            "id": "d1cvojve",
+            "name": "Mamemon X",
+            "role": "Melee DPS",
+            "after": 392053.36239609605
+          },
+          {
+            "id": "d9d1qoi",
+            "name": "Omegamon X(Royal Knight X)",
+            "role": "Melee DPS",
+            "after": 349586.5234257039
+          },
+          {
+            "id": "dbnm0me",
+            "name": "Alphamon Ouryuken(Royal Knight X)",
+            "role": "Tank",
+            "after": 46709.720038249885
+          },
+          {
+            "id": "d18u0e39",
+            "name": "Omegamon X(Royal Knight X)",
+            "role": "Hybrid",
+            "after": 88888.85701462507
+          }
+        ],
+        "tankUp": [],
+        "tankDown": [],
+        "tankNew": [
+          {
+            "id": "dbnm0me",
+            "name": "Alphamon Ouryuken(Royal Knight X)",
+            "role": "Tank",
+            "after": 4.150126971033588
+          }
+        ],
+        "healerUp": [],
+        "healerDown": [],
+        "healerNew": [],
+        "statusChanges": [
+          {
+            "id": "dqt9ot4",
+            "name": "Alphamon Ouryuken(Royal Knight X)",
+            "role": "Melee DPS",
+            "to": "complete"
+          },
+          {
+            "id": "d1918ice",
+            "name": "BeelStarmon X",
+            "role": "Ranged DPS",
+            "to": "complete"
+          },
+          {
+            "id": "dho03vf",
+            "name": "BeelStarmon X(Sealed)",
+            "role": "Ranged DPS",
+            "to": "complete"
+          },
+          {
+            "id": "d16yov8v",
+            "name": "Gaioumon",
+            "role": "Melee DPS",
+            "to": "complete"
+          },
+          {
+            "id": "dquqadj",
+            "name": "Gaioumon Itto Mode (SSS)",
+            "role": "Melee DPS",
+            "to": "complete"
+          },
+          {
+            "id": "d45wx37",
+            "name": "Gaioumon: Itto Mode",
+            "role": "Melee DPS",
+            "to": "complete"
+          },
+          {
+            "id": "db2bhiq",
+            "name": "Jesmon GX (SSS)",
+            "role": "Melee DPS",
+            "to": "complete"
+          },
+          {
+            "id": "d1cvojve",
+            "name": "Mamemon X",
+            "role": "Melee DPS",
+            "to": "complete"
+          },
+          {
+            "id": "d9d1qoi",
+            "name": "Omegamon X(Royal Knight X)",
+            "role": "Melee DPS",
+            "to": "complete"
+          },
+          {
+            "id": "dbnm0me",
+            "name": "Alphamon Ouryuken(Royal Knight X)",
+            "role": "Tank",
+            "to": "complete"
+          },
+          {
+            "id": "d18u0e39",
+            "name": "Omegamon X(Royal Knight X)",
+            "role": "Hybrid",
+            "to": "complete"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-22T13:43:17.257Z-c02lb3",
       "finishedAt": "2026-12-22T13:43:17.257Z",
@@ -5021,32 +5564,6 @@
       "apiDiffs": [],
       "summary": {
         "finishedAt": "2026-11-01T12:54:43.397Z",
-        "mode": "force",
-        "refreshedCount": 559,
-        "dpsUp": [],
-        "dpsDown": [],
-        "dpsNew": [],
-        "tankUp": [],
-        "tankDown": [],
-        "tankNew": [],
-        "healerUp": [],
-        "healerDown": [],
-        "healerNew": [],
-        "statusChanges": []
-      }
-    },
-    {
-      "id": "2026-11-01T04:47:40.713Z-tn2mj4",
-      "finishedAt": "2026-11-01T04:47:40.713Z",
-      "mode": "force",
-      "refreshedCount": 559,
-      "apiCount": 0,
-      "tierCount": 0,
-      "sampleDigimon": [],
-      "apiDiffById": {},
-      "apiDiffs": [],
-      "summary": {
-        "finishedAt": "2026-11-01T04:47:40.713Z",
         "mode": "force",
         "refreshedCount": 559,
         "dpsUp": [],
