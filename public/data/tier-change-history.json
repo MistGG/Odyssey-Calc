@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-22T00:17:20.081Z",
+  "updated_at": "2026-12-22T13:43:17.230Z",
   "runs": [
+    {
+      "id": "2026-12-22T13:43:17.257Z-c02lb3",
+      "finishedAt": "2026-12-22T13:43:17.257Z",
+      "mode": "force",
+      "refreshedCount": 571,
+      "apiCount": 1,
+      "tierCount": 1,
+      "sampleDigimon": [
+        {
+          "id": "dx6smvo",
+          "name": "Jesmon GX",
+          "cause": "api"
+        }
+      ],
+      "apiDiffById": {},
+      "apiDiffs": [],
+      "summary": {
+        "finishedAt": "2026-12-22T13:43:17.257Z",
+        "mode": "force",
+        "refreshedCount": 571,
+        "dpsUp": [],
+        "dpsDown": [],
+        "dpsNew": [
+          {
+            "id": "dx6smvo",
+            "name": "Jesmon GX",
+            "role": "Melee DPS",
+            "after": 225179.96982073408
+          }
+        ],
+        "tankUp": [],
+        "tankDown": [],
+        "tankNew": [],
+        "healerUp": [],
+        "healerDown": [],
+        "healerNew": [],
+        "statusChanges": [
+          {
+            "id": "dx6smvo",
+            "name": "Jesmon GX",
+            "role": "Melee DPS",
+            "to": "complete"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-22T00:17:20.123Z-30kdlh",
       "finishedAt": "2026-12-22T00:17:20.123Z",
@@ -5001,32 +5047,6 @@
       "apiDiffs": [],
       "summary": {
         "finishedAt": "2026-11-01T04:47:40.713Z",
-        "mode": "force",
-        "refreshedCount": 559,
-        "dpsUp": [],
-        "dpsDown": [],
-        "dpsNew": [],
-        "tankUp": [],
-        "tankDown": [],
-        "tankNew": [],
-        "healerUp": [],
-        "healerDown": [],
-        "healerNew": [],
-        "statusChanges": []
-      }
-    },
-    {
-      "id": "2026-10-31T21:09:58.756Z-hol6z8",
-      "finishedAt": "2026-10-31T21:09:58.756Z",
-      "mode": "force",
-      "refreshedCount": 559,
-      "apiCount": 0,
-      "tierCount": 0,
-      "sampleDigimon": [],
-      "apiDiffById": {},
-      "apiDiffs": [],
-      "summary": {
-        "finishedAt": "2026-10-31T21:09:58.756Z",
         "mode": "force",
         "refreshedCount": 559,
         "dpsUp": [],
