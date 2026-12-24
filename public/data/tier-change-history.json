@@ -1,6 +1,686 @@
 {
-  "updated_at": "2026-12-24T13:29:23.220Z",
+  "updated_at": "2026-12-24T22:41:42.826Z",
   "runs": [
+    {
+      "id": "2026-12-24T22:41:42.848Z-r34frt",
+      "finishedAt": "2026-12-24T22:41:42.848Z",
+      "mode": "force",
+      "refreshedCount": 582,
+      "apiCount": 26,
+      "tierCount": 21,
+      "sampleDigimon": [
+        {
+          "id": "de00who",
+          "name": "V-mon",
+          "cause": "api"
+        },
+        {
+          "id": "dbnm0me",
+          "name": "Alphamon Ouryuken(Royal Knight X)",
+          "cause": "api"
+        },
+        {
+          "id": "dfwwn6s",
+          "name": "Agumon(Classic)",
+          "cause": "api"
+        },
+        {
+          "id": "d1a4bqf2",
+          "name": "Dorugamon",
+          "cause": "api"
+        },
+        {
+          "id": "d1ql4gn6",
+          "name": "Dorumon",
+          "cause": "api"
+        },
+        {
+          "id": "dbzt6ro",
+          "name": "Dorumon",
+          "cause": "api"
+        },
+        {
+          "id": "d1hxpawa",
+          "name": "Dorumon",
+          "cause": "api"
+        },
+        {
+          "id": "d3vjay5",
+          "name": "Gabumon",
+          "cause": "api"
+        },
+        {
+          "id": "dmod5tv",
+          "name": "Garurumon",
+          "cause": "api"
+        },
+        {
+          "id": "d9qh2rg",
+          "name": "Grademon",
+          "cause": "api"
+        },
+        {
+          "id": "dvq7beo",
+          "name": "Greymon",
+          "cause": "api"
+        },
+        {
+          "id": "d1u1j6kk",
+          "name": "Growmon",
+          "cause": "api"
+        }
+      ],
+      "apiDiffById": {
+        "dfwwn6s": [
+          "Skill Brave Heart description: \"A powerful strike empowered by courage.\" -> \"Fires a blazing shot from the mouth, empowered by courage.\""
+        ],
+        "d1a4bqf2": [
+          "Skill Cannonball cast_time: 2 -> 1.5",
+          "Skill Power Metal cast_time: 3 -> 1.5",
+          "Skill Iron Barrage cast_time: 2 -> 1.8",
+          "Skill Power Metal Strike cast_time: 3 -> 1.5"
+        ],
+        "d1ql4gn6": [
+          "Skill Metal Volley name: \"Metal Stamp\" -> \"Metal Volley\"",
+          "Skill Metal Volley description: \"Charges with full force, dealing massive damage.\" -> \"Fires a full-force volley of iron balls from the mouth, dealing massive damage.\""
+        ],
+        "dbzt6ro": [
+          "Skill Metal Volley name: \"Metal Stamp\" -> \"Metal Volley\"",
+          "Skill Metal Volley description: \"Charges with full force, dealing massive damage.\" -> \"Fires a full-force volley of iron balls from the mouth, dealing massive damage.\""
+        ],
+        "d1hxpawa": [
+          "Skill Metal Volley name: \"Metal Stamp\" -> \"Metal Volley\"",
+          "Skill Metal Volley description: \"Charges with full force, dealing massive damage.\" -> \"Fires a full-force volley of iron balls from the mouth, dealing massive damage.\""
+        ],
+        "d3vjay5": [
+          "Skill Blue Blaster description: \"Releases a burst of ice energy, hitting all nearby enemies and generating aggro.\" -> \"Blasts icy blue fire from the mouth, hitting every enemy in the line ahead and generating aggro.\""
+        ],
+        "dmod5tv": [
+          "Skill Freeze Fang cast_time: 2.5 -> 2",
+          "Skill Howling Blaster cast_time: 3 -> 2",
+          "Skill Glacial Stampede cast_time: 2.5 -> 2.2"
+        ],
+        "d9qh2rg": [
+          "Skill Cross Blade cast_time: 2 -> 1.5",
+          "Skill Dual Gale Slash cast_time: 2.3 -> 1.7",
+          "Skill Blade Cyclone cast_time: 2 -> 2.2",
+          "Skill Cross Annihilator cast_time: 2.6 -> 2.4",
+          "Skill Sword Saint Aura description: \"Grademon raises his Souken Achilles, the trident's edges singing with knightly speed. Increases Attack Power by 934 (+87 per Skill Level) and increases Critical Rate by 15% for 20 seconds.\" -> \"Grademon raises his Souken Achilles, the twin blades singing with knightly speed. Increases Attack Power by 934 (+87 per Skill Level) and increases Critical Rate by 15% for 20 seconds.\""
+        ],
+        "dvq7beo": [
+          "Skill Blazing Tail name: \"Great Tooth\" -> \"Blazing Tail\"",
+          "Skill Blazing Tail cast_time: 1.67 -> 1.7",
+          "Skill Blazing Tail description: \"Hits the opponent using your tail\" -> \"Spins around and smashes the target with a burning tail.\"",
+          "Skill Mega Flame cast_time: 1.67 -> 2",
+          "Skill Fire Wall cast_time: 1.67 -> 2.2",
+          "Skill Mega Flame cast_time: 1.67 -> 2.4"
+        ],
+        "d1u1j6kk": [
+          "Skill Plasma Blade cast_time: 3.27 -> 1.8",
+          "Skill Exhaust Flame cast_time: 3.5 -> 2",
+          "Skill Exhaust Flame Aura cast_time: 3.27 -> 2.35"
+        ],
+        "d1ykxfmc": [
+          "Skill Rock Breaker cast_time: 1.67 -> 1.8",
+          "Skill Fireball cast_time: 2.5 -> 1.8",
+          "Skill Hazard's Glimpse cast_time: 1 -> 2.1"
+        ],
+        "d1mjgc4g": [
+          "Skill Rock Breaker cast_time: 1.67 -> 1.8",
+          "Skill Fireball cast_time: 2.5 -> 1.8",
+          "Skill Hazard's Glimpse cast_time: 1 -> 2.1"
+        ],
+        "d1t82jaj": [
+          "Skill Beet Horn cast_time: 1.6 -> 1.8",
+          "Skill Mega Blaster cast_time: 2.3 -> 1.8",
+          "Skill Mega Blaster AoE cast_time: 1.6 -> 1.9"
+        ],
+        "dcsfxgo": [
+          "Skill Onibidama cast_time: 2 -> 1.7",
+          "Skill Koenryu cast_time: 2.6 -> 2",
+          "Skill Kyuubi Soul cast_time: 2 -> 1.9"
+        ],
+        "dc6ccei": [
+          "Skill Horn Buster name: \"Burst Shot\" -> \"Horn Buster\"",
+          "Skill Horn Buster cast_time: 2.6 -> 2",
+          "Skill Giant Missile cast_time: 2.6 -> 2.2",
+          "Skill Thunder Burst cast_time: 2 -> 2.2"
+        ],
+        "d1wxjqjk": [
+          "Skill Metal Slash cast_time: 2.33 -> 1.85",
+          "Skill Giga Destroyer cast_time: 2 -> 2.1",
+          "Skill Giga Tempest cast_time: 2 -> 2.5",
+          "Skill Trident Annihilator cast_time: 2.6 -> 2.5"
+        ],
+        "d153jub0": [
+          "Skill Ambush Crunch description: \"Flies to the enemy, pushes down on the enemy with both legs and chews and cuts the vital point into small pieces.\" -> \"Crouches low, then lunges at the enemy and crunches the vital point in its jaws.\""
+        ],
+        "d1kcvgac": [
+          "Skill Kabutogaeshi cast_time: 1.6 -> 1.5",
+          "Skill Iai-Jin cast_time: 1.8 -> 1.5",
+          "Skill Blade Circle cast_time: 1.6 -> 1.5",
+          "Skill Old Interface cast_time: 1.8 -> 1.5"
+        ],
+        "dhyyb46": [
+          "Skill Kofuusatsu cast_time: 2.5 -> 1.5",
+          "Skill Bonhitsusen cast_time: 2.8 -> 2.4"
+        ],
+        "dd89h5y": [
+          "Skill Bunny Blast cast_time: 1 -> 1.8",
+          "Skill Bunny Blast description: \"Shoots ball of heat from mouth\" -> \"Shoots a quick row of small, hot shots from the mouth.\"",
+          "Skill Terrier Tornado cast_time: 1.6 -> 2.1",
+          "Skill Terrier Tornado description: \"Rotates body to creates a small tornado\" -> \"Spins like a propeller with both long ears spread and drills into the opponent as a small tornado.\"",
+          "Skill Petit Twister cast_time: 1.6 -> 2.2",
+          "Skill Blazing Fire cast_time: 1 -> 2.5"
+        ],
+        "d1h9g8uj": [
+          "Skill Double Edge cast_time: 1.6 -> 2.1",
+          "Skill Atomic Blaster cast_time: 1.6 -> 2.2",
+          "Skill Atomic Barrage cast_time: 2 -> 2.5"
+        ],
+        "d1vn0w8": [
+          "Skill Baldy Blow cast_time: 2.3 -> 1.75",
+          "Skill Kaiser Nail cast_time: 2.8 -> 1.8",
+          "Skill Kaiser Cyclone cast_time: 2 -> 2.3"
+        ],
+        "d1mtyzs7": [
+          "Skill Iron Punch name: \"\" -> \"Iron Punch\"",
+          "Skill Iron Punch base_dmg: 15 -> 6075",
+          "Skill Iron Punch scaling: 15 -> 364",
+          "Skill Iron Punch cast_time: 0 -> 2",
+          "Skill Iron Punch cooldown: 2.4 -> 4",
+          "Skill Iron Punch ds_cost: 24 -> 140",
+          "Skill Iron Punch description: \"Throws powerful punches agianst the opponent\" -> \"Throws powerful iron punches against the opponent.\"",
+          "Skill Big Bang Eruption name: \"\" -> \"Big Bang Eruption\""
+        ],
+        "d1karibs": [
+          "Skill Stinger Surprise name: \"\" -> \"Stinger Surprise\"",
+          "Skill Stinger Surprise description: \"Scorpiomon attacks with this skill.\" -> \"Crosses both claws and tears them open, sending a cutting shockwave into the enemy.\"",
+          "Skill Scorpion Storm name: \"\" -> \"Scorpion Storm\"",
+          "Skill Scorpion Storm cast_time: 2.4 -> 2",
+          "Skill Scorpion Storm cooldown: 11.5 -> 11.1",
+          "Skill Scorpion Storm description: \"Scorpiomon attacks with this skill.\" -> \"Rears up and blasts the enemy with a stream of desert sand.\"",
+          "Skill Stinger Annihilator cast_time: 2.6 -> 2.2",
+          "Skill Predator Aura cast_time: 2.3 -> 1.9"
+        ],
+        "d159ikl": [
+          "Skill Pinpoint Weapon Works description: \"Vulcanusmon forges the perfect blade in an instant and hurls it white-hot into the target. Restores 1,300 HP (+130 per Skill Level) to you and nearby allies and increases Attack Power by 10% for 15 seconds.\" -> \"Vulcanusmon forges the perfect blade in an instant and hurls it white-hot into the target. Restores 2% of MaxHP to you and nearby allies and increases Attack Power by 10% for 15 seconds.\"",
+          "Skill Appropriate Works description: \"Vulcanusmon forges a weapon for each of his eight arms and rains them down on every enemy around the target. Restores 1,700 HP (+170 per Skill Level) to you and nearby allies and increases Skill Damage by 10% (+1% per Skill Level) for 15 seconds.\" -> \"Vulcanusmon forges a weapon for each of his eight arms and rains them down on every enemy around the target. Restores 3% of MaxHP to you and nearby allies and increases Skill Damage by 10% (+1% per Skill Level) for 15 seconds.\"",
+          "Skill Bomber Art description: \"Vulcanusmon fires up his welding torches and pours the heat of his forge into his allies. Instantly restores 2,100 HP (+210 per Skill Level) to you and nearby allies and increases Attack Speed by 12% for 15 seconds.\" -> \"Vulcanusmon fires up his welding torches and pours the heat of his forge into his allies. Instantly restores 6,298 HP (+967 per Skill Level) and 7% of MaxHP to you and nearby allies and increases Attack Speed by 7% for 15 seconds.\"",
+          "Skill Bomber Art buff description: \"Increases Attack Speed by 12%.\" -> \"Increases Attack Speed by 7%.\"",
+          "Skill Forge of Olympos description: \"Vulcanusmon hammers out armour for the whole party at the forge of Olympos. Instantly restores 2,500 HP (+250 per Skill Level) to you and nearby allies and increases DE by 537 (+105 per Skill Level) for 15 seconds.\" -> \"Vulcanusmon hammers out armour for the whole party at the forge of Olympos. Instantly restores 7,542 HP (+1,379 per Skill Level) and 11% of MaxHP to you and nearby allies and reduces damage taken by 20% for 15 seconds.\"",
+          "Skill Forge of Olympos buff description: \"Increases DE by 537 (+105 per Skill Level).\" -> \"Reduces damage taken by 20%.\"",
+          "Skill Masterwork cooldown: 65 -> 150",
+          "Skill Masterwork description: \"Vulcanusmon raises all eight arms and forges his masterwork, a golden aegis, around the party. Instantly restores 2,900 HP (+290 per Skill Level) to you and nearby allies and grants a Shield of 9,400 (+2,450 per Skill Level) for 15 seconds.\" -> \"Vulcanusmon raises all eight arms and forges his masterwork, a golden aegis, around the party. Instantly restores 100% of MaxHP to you and nearby allies and reduces damage taken by 100% for 5 seconds.\""
+        ],
+        "dbnm0me": [
+          "HP: 75734 -> 83753",
+          "Attack: 9204 -> 8892",
+          "Stats.defense: 4653 -> 5217"
+        ]
+      },
+      "apiDiffs": [
+        {
+          "id": "dfwwn6s",
+          "name": "Agumon(Classic)",
+          "lines": [
+            "Skill Brave Heart description: \"A powerful strike empowered by courage.\" -> \"Fires a blazing shot from the mouth, empowered by courage.\""
+          ]
+        },
+        {
+          "id": "d1a4bqf2",
+          "name": "Dorugamon",
+          "lines": [
+            "Skill Cannonball cast_time: 2 -> 1.5",
+            "Skill Power Metal cast_time: 3 -> 1.5",
+            "Skill Iron Barrage cast_time: 2 -> 1.8",
+            "Skill Power Metal Strike cast_time: 3 -> 1.5"
+          ]
+        },
+        {
+          "id": "d1ql4gn6",
+          "name": "Dorumon",
+          "lines": [
+            "Skill Metal Volley name: \"Metal Stamp\" -> \"Metal Volley\"",
+            "Skill Metal Volley description: \"Charges with full force, dealing massive damage.\" -> \"Fires a full-force volley of iron balls from the mouth, dealing massive damage.\""
+          ]
+        },
+        {
+          "id": "dbzt6ro",
+          "name": "Dorumon",
+          "lines": [
+            "Skill Metal Volley name: \"Metal Stamp\" -> \"Metal Volley\"",
+            "Skill Metal Volley description: \"Charges with full force, dealing massive damage.\" -> \"Fires a full-force volley of iron balls from the mouth, dealing massive damage.\""
+          ]
+        },
+        {
+          "id": "d1hxpawa",
+          "name": "Dorumon",
+          "lines": [
+            "Skill Metal Volley name: \"Metal Stamp\" -> \"Metal Volley\"",
+            "Skill Metal Volley description: \"Charges with full force, dealing massive damage.\" -> \"Fires a full-force volley of iron balls from the mouth, dealing massive damage.\""
+          ]
+        },
+        {
+          "id": "d3vjay5",
+          "name": "Gabumon",
+          "lines": [
+            "Skill Blue Blaster description: \"Releases a burst of ice energy, hitting all nearby enemies and generating aggro.\" -> \"Blasts icy blue fire from the mouth, hitting every enemy in the line ahead and generating aggro.\""
+          ]
+        },
+        {
+          "id": "dmod5tv",
+          "name": "Garurumon",
+          "lines": [
+            "Skill Freeze Fang cast_time: 2.5 -> 2",
+            "Skill Howling Blaster cast_time: 3 -> 2",
+            "Skill Glacial Stampede cast_time: 2.5 -> 2.2"
+          ]
+        },
+        {
+          "id": "d9qh2rg",
+          "name": "Grademon",
+          "lines": [
+            "Skill Cross Blade cast_time: 2 -> 1.5",
+            "Skill Dual Gale Slash cast_time: 2.3 -> 1.7",
+            "Skill Blade Cyclone cast_time: 2 -> 2.2",
+            "Skill Cross Annihilator cast_time: 2.6 -> 2.4",
+            "Skill Sword Saint Aura description: \"Grademon raises his Souken Achilles, the trident's edges singing with knightly speed. Increases Attack Power by 934 (+87 per Skill Level) and increases Critical Rate by 15% for 20 seconds.\" -> \"Grademon raises his Souken Achilles, the twin blades singing with knightly speed. Increases Attack Power by 934 (+87 per Skill Level) and increases Critical Rate by 15% for 20 seconds.\""
+          ]
+        },
+        {
+          "id": "dvq7beo",
+          "name": "Greymon",
+          "lines": [
+            "Skill Blazing Tail name: \"Great Tooth\" -> \"Blazing Tail\"",
+            "Skill Blazing Tail cast_time: 1.67 -> 1.7",
+            "Skill Blazing Tail description: \"Hits the opponent using your tail\" -> \"Spins around and smashes the target with a burning tail.\"",
+            "Skill Mega Flame cast_time: 1.67 -> 2",
+            "Skill Fire Wall cast_time: 1.67 -> 2.2",
+            "Skill Mega Flame cast_time: 1.67 -> 2.4"
+          ]
+        },
+        {
+          "id": "d1u1j6kk",
+          "name": "Growmon",
+          "lines": [
+            "Skill Plasma Blade cast_time: 3.27 -> 1.8",
+            "Skill Exhaust Flame cast_time: 3.5 -> 2",
+            "Skill Exhaust Flame Aura cast_time: 3.27 -> 2.35"
+          ]
+        },
+        {
+          "id": "d1ykxfmc",
+          "name": "Guilmon",
+          "lines": [
+            "Skill Rock Breaker cast_time: 1.67 -> 1.8",
+            "Skill Fireball cast_time: 2.5 -> 1.8",
+            "Skill Hazard's Glimpse cast_time: 1 -> 2.1"
+          ]
+        },
+        {
+          "id": "d1mjgc4g",
+          "name": "Guilmon[ChaosDukemon]",
+          "lines": [
+            "Skill Rock Breaker cast_time: 1.67 -> 1.8",
+            "Skill Fireball cast_time: 2.5 -> 1.8",
+            "Skill Hazard's Glimpse cast_time: 1 -> 2.1"
+          ]
+        },
+        {
+          "id": "d1t82jaj",
+          "name": "Kabuterimon",
+          "lines": [
+            "Skill Beet Horn cast_time: 1.6 -> 1.8",
+            "Skill Mega Blaster cast_time: 2.3 -> 1.8",
+            "Skill Mega Blaster AoE cast_time: 1.6 -> 1.9"
+          ]
+        },
+        {
+          "id": "dcsfxgo",
+          "name": "Kyubimon",
+          "lines": [
+            "Skill Onibidama cast_time: 2 -> 1.7",
+            "Skill Koenryu cast_time: 2.6 -> 2",
+            "Skill Kyuubi Soul cast_time: 2 -> 1.9"
+          ]
+        },
+        {
+          "id": "dc6ccei",
+          "name": "MegaKabuterimon",
+          "lines": [
+            "Skill Horn Buster name: \"Burst Shot\" -> \"Horn Buster\"",
+            "Skill Horn Buster cast_time: 2.6 -> 2",
+            "Skill Giant Missile cast_time: 2.6 -> 2.2",
+            "Skill Thunder Burst cast_time: 2 -> 2.2"
+          ]
+        },
+        {
+          "id": "d1wxjqjk",
+          "name": "MetalGreymon",
+          "lines": [
+            "Skill Metal Slash cast_time: 2.33 -> 1.85",
+            "Skill Giga Destroyer cast_time: 2 -> 2.1",
+            "Skill Giga Tempest cast_time: 2 -> 2.5",
+            "Skill Trident Annihilator cast_time: 2.6 -> 2.5"
+          ]
+        },
+        {
+          "id": "d153jub0",
+          "name": "RaptorDramon",
+          "lines": [
+            "Skill Ambush Crunch description: \"Flies to the enemy, pushes down on the enemy with both legs and chews and cuts the vital point into small pieces.\" -> \"Crouches low, then lunges at the enemy and crunches the vital point in its jaws.\""
+          ]
+        },
+        {
+          "id": "d1kcvgac",
+          "name": "Ryudamon",
+          "lines": [
+            "Skill Kabutogaeshi cast_time: 1.6 -> 1.5",
+            "Skill Iai-Jin cast_time: 1.8 -> 1.5",
+            "Skill Blade Circle cast_time: 1.6 -> 1.5",
+            "Skill Old Interface cast_time: 1.8 -> 1.5"
+          ]
+        },
+        {
+          "id": "dhyyb46",
+          "name": "Taomon",
+          "lines": [
+            "Skill Kofuusatsu cast_time: 2.5 -> 1.5",
+            "Skill Bonhitsusen cast_time: 2.8 -> 2.4"
+          ]
+        },
+        {
+          "id": "dd89h5y",
+          "name": "Terriermon",
+          "lines": [
+            "Skill Bunny Blast cast_time: 1 -> 1.8",
+            "Skill Bunny Blast description: \"Shoots ball of heat from mouth\" -> \"Shoots a quick row of small, hot shots from the mouth.\"",
+            "Skill Terrier Tornado cast_time: 1.6 -> 2.1",
+            "Skill Terrier Tornado description: \"Rotates body to creates a small tornado\" -> \"Spins like a propeller with both long ears spread and drills into the opponent as a small tornado.\"",
+            "Skill Petit Twister cast_time: 1.6 -> 2.2",
+            "Skill Blazing Fire cast_time: 1 -> 2.5"
+          ]
+        },
+        {
+          "id": "d1h9g8uj",
+          "name": "WarGrowlmon",
+          "lines": [
+            "Skill Double Edge cast_time: 1.6 -> 2.1",
+            "Skill Atomic Blaster cast_time: 1.6 -> 2.2",
+            "Skill Atomic Barrage cast_time: 2 -> 2.5"
+          ]
+        },
+        {
+          "id": "d1vn0w8",
+          "name": "WereGarurumon",
+          "lines": [
+            "Skill Baldy Blow cast_time: 2.3 -> 1.75",
+            "Skill Kaiser Nail cast_time: 2.8 -> 1.8",
+            "Skill Kaiser Cyclone cast_time: 2 -> 2.3"
+          ]
+        },
+        {
+          "id": "d1mtyzs7",
+          "name": "PileVolcamon",
+          "lines": [
+            "Skill Iron Punch name: \"\" -> \"Iron Punch\"",
+            "Skill Iron Punch base_dmg: 15 -> 6075",
+            "Skill Iron Punch scaling: 15 -> 364",
+            "Skill Iron Punch cast_time: 0 -> 2",
+            "Skill Iron Punch cooldown: 2.4 -> 4",
+            "Skill Iron Punch ds_cost: 24 -> 140",
+            "Skill Iron Punch description: \"Throws powerful punches agianst the opponent\" -> \"Throws powerful iron punches against the opponent.\"",
+            "Skill Big Bang Eruption name: \"\" -> \"Big Bang Eruption\""
+          ]
+        },
+        {
+          "id": "d1karibs",
+          "name": "Scorpiomon",
+          "lines": [
+            "Skill Stinger Surprise name: \"\" -> \"Stinger Surprise\"",
+            "Skill Stinger Surprise description: \"Scorpiomon attacks with this skill.\" -> \"Crosses both claws and tears them open, sending a cutting shockwave into the enemy.\"",
+            "Skill Scorpion Storm name: \"\" -> \"Scorpion Storm\"",
+            "Skill Scorpion Storm cast_time: 2.4 -> 2",
+            "Skill Scorpion Storm cooldown: 11.5 -> 11.1",
+            "Skill Scorpion Storm description: \"Scorpiomon attacks with this skill.\" -> \"Rears up and blasts the enemy with a stream of desert sand.\"",
+            "Skill Stinger Annihilator cast_time: 2.6 -> 2.2",
+            "Skill Predator Aura cast_time: 2.3 -> 1.9"
+          ]
+        },
+        {
+          "id": "d159ikl",
+          "name": "Vulcanusmon",
+          "lines": [
+            "Skill Pinpoint Weapon Works description: \"Vulcanusmon forges the perfect blade in an instant and hurls it white-hot into the target. Restores 1,300 HP (+130 per Skill Level) to you and nearby allies and increases Attack Power by 10% for 15 seconds.\" -> \"Vulcanusmon forges the perfect blade in an instant and hurls it white-hot into the target. Restores 2% of MaxHP to you and nearby allies and increases Attack Power by 10% for 15 seconds.\"",
+            "Skill Appropriate Works description: \"Vulcanusmon forges a weapon for each of his eight arms and rains them down on every enemy around the target. Restores 1,700 HP (+170 per Skill Level) to you and nearby allies and increases Skill Damage by 10% (+1% per Skill Level) for 15 seconds.\" -> \"Vulcanusmon forges a weapon for each of his eight arms and rains them down on every enemy around the target. Restores 3% of MaxHP to you and nearby allies and increases Skill Damage by 10% (+1% per Skill Level) for 15 seconds.\"",
+            "Skill Bomber Art description: \"Vulcanusmon fires up his welding torches and pours the heat of his forge into his allies. Instantly restores 2,100 HP (+210 per Skill Level) to you and nearby allies and increases Attack Speed by 12% for 15 seconds.\" -> \"Vulcanusmon fires up his welding torches and pours the heat of his forge into his allies. Instantly restores 6,298 HP (+967 per Skill Level) and 7% of MaxHP to you and nearby allies and increases Attack Speed by 7% for 15 seconds.\"",
+            "Skill Bomber Art buff description: \"Increases Attack Speed by 12%.\" -> \"Increases Attack Speed by 7%.\"",
+            "Skill Forge of Olympos description: \"Vulcanusmon hammers out armour for the whole party at the forge of Olympos. Instantly restores 2,500 HP (+250 per Skill Level) to you and nearby allies and increases DE by 537 (+105 per Skill Level) for 15 seconds.\" -> \"Vulcanusmon hammers out armour for the whole party at the forge of Olympos. Instantly restores 7,542 HP (+1,379 per Skill Level) and 11% of MaxHP to you and nearby allies and reduces damage taken by 20% for 15 seconds.\"",
+            "Skill Forge of Olympos buff description: \"Increases DE by 537 (+105 per Skill Level).\" -> \"Reduces damage taken by 20%.\"",
+            "Skill Masterwork cooldown: 65 -> 150",
+            "Skill Masterwork description: \"Vulcanusmon raises all eight arms and forges his masterwork, a golden aegis, around the party. Instantly restores 2,900 HP (+290 per Skill Level) to you and nearby allies and grants a Shield of 9,400 (+2,450 per Skill Level) for 15 seconds.\" -> \"Vulcanusmon raises all eight arms and forges his masterwork, a golden aegis, around the party. Instantly restores 100% of MaxHP to you and nearby allies and reduces damage taken by 100% for 5 seconds.\""
+          ]
+        },
+        {
+          "id": "dbnm0me",
+          "name": "Alphamon Ouryuken(Royal Knight X)",
+          "lines": [
+            "HP: 75734 -> 83753",
+            "Attack: 9204 -> 8892",
+            "Stats.defense: 4653 -> 5217"
+          ]
+        }
+      ],
+      "summary": {
+        "finishedAt": "2026-12-24T22:41:42.848Z",
+        "mode": "force",
+        "refreshedCount": 582,
+        "dpsUp": [
+          {
+            "id": "d1a4bqf2",
+            "name": "Dorugamon",
+            "role": "Melee DPS",
+            "before": 8991.544429883295,
+            "after": 10225.34831543843,
+            "delta": 1233.803885555135
+          },
+          {
+            "id": "dmod5tv",
+            "name": "Garurumon",
+            "role": "Tank",
+            "before": 3764.4546746961305,
+            "after": 4544.04790044444,
+            "delta": 779.5932257483091
+          },
+          {
+            "id": "d9qh2rg",
+            "name": "Grademon",
+            "role": "Melee DPS",
+            "before": 16025.825431827048,
+            "after": 16488.850782706544,
+            "delta": 463.0253508794958
+          },
+          {
+            "id": "d1u1j6kk",
+            "name": "Growmon",
+            "role": "Tank",
+            "before": 3647.375976095617,
+            "after": 4449.376067768598,
+            "delta": 802.000091672981
+          },
+          {
+            "id": "d1ykxfmc",
+            "name": "Guilmon",
+            "role": "Tank",
+            "before": 2969.038333978864,
+            "after": 2994.378755659855,
+            "delta": 25.340421680990858
+          },
+          {
+            "id": "d1t82jaj",
+            "name": "Kabuterimon",
+            "role": "Tank",
+            "before": 4256.984981727574,
+            "after": 4328.107557575756,
+            "delta": 71.12257584818144
+          },
+          {
+            "id": "dcsfxgo",
+            "name": "Kyubimon",
+            "role": "Support",
+            "before": 3666.304407111112,
+            "after": 4523.098134216341,
+            "delta": 856.7937271052292
+          },
+          {
+            "id": "dc6ccei",
+            "name": "MegaKabuterimon",
+            "role": "Tank",
+            "before": 6924.613866190216,
+            "after": 7032.024717333333,
+            "delta": 107.41085114311682
+          },
+          {
+            "id": "d1kcvgac",
+            "name": "Ryudamon",
+            "role": "Melee DPS",
+            "before": 3347.141166181114,
+            "after": 3424.634833792225,
+            "delta": 77.49366761111105
+          },
+          {
+            "id": "dhyyb46",
+            "name": "Taomon",
+            "role": "Support",
+            "before": 5998.522633037693,
+            "after": 6530.037450000003,
+            "delta": 531.5148169623108
+          },
+          {
+            "id": "d1vn0w8",
+            "name": "WereGarurumon",
+            "role": "Tank",
+            "before": 6159.7214613510505,
+            "after": 6566.950248777777,
+            "delta": 407.22878742672674
+          },
+          {
+            "id": "d1mtyzs7",
+            "name": "PileVolcamon",
+            "role": "None",
+            "before": 6093.971511111095,
+            "after": 22448.3282469546,
+            "delta": 16354.356735843503
+          },
+          {
+            "id": "d1karibs",
+            "name": "Scorpiomon",
+            "role": "None",
+            "before": 2024.4624446666667,
+            "after": 2448.2689062465606,
+            "delta": 423.80646157989395
+          }
+        ],
+        "dpsDown": [
+          {
+            "id": "dvq7beo",
+            "name": "Greymon",
+            "role": "Melee DPS",
+            "before": 9657.80530042495,
+            "after": 9258.532173503329,
+            "delta": -399.27312692162195
+          },
+          {
+            "id": "d1mjgc4g",
+            "name": "Guilmon[ChaosDukemon]",
+            "role": "Melee DPS",
+            "before": 3945.6320462502113,
+            "after": 3832.212244268765,
+            "delta": -113.4198019814462
+          },
+          {
+            "id": "d1wxjqjk",
+            "name": "MetalGreymon",
+            "role": "Melee DPS",
+            "before": 15575.815860105991,
+            "after": 15505.537372630553,
+            "delta": -70.27848747543794
+          },
+          {
+            "id": "dd89h5y",
+            "name": "Terriermon",
+            "role": "Melee DPS",
+            "before": 4150.590151746119,
+            "after": 3532.9363166417907,
+            "delta": -617.6538351043282
+          },
+          {
+            "id": "d1h9g8uj",
+            "name": "WarGrowlmon",
+            "role": "Tank",
+            "before": 6474.831523909447,
+            "after": 5849.509126559915,
+            "delta": -625.3223973495324
+          },
+          {
+            "id": "dbnm0me",
+            "name": "Alphamon Ouryuken(Royal Knight X)",
+            "role": "Tank",
+            "before": 46709.720038249885,
+            "after": 46696.30512542953,
+            "delta": -13.41491282035713
+          }
+        ],
+        "dpsNew": [
+          {
+            "id": "de00who",
+            "name": "V-mon",
+            "role": "Hybrid",
+            "after": 4273.38011437791
+          }
+        ],
+        "tankUp": [
+          {
+            "id": "dbnm0me",
+            "name": "Alphamon Ouryuken(Royal Knight X)",
+            "role": "Tank",
+            "before": 4.150126971033588,
+            "after": 4.224424076601141,
+            "delta": 0.07429710556755342
+          }
+        ],
+        "tankDown": [],
+        "tankNew": [],
+        "healerUp": [
+          {
+            "id": "d159ikl",
+            "name": "Vulcanusmon",
+            "role": "Support",
+            "before": 6.531230740002696,
+            "after": 7.276107765429003,
+            "delta": 0.7448770254263071
+          }
+        ],
+        "healerDown": [],
+        "healerNew": [],
+        "statusChanges": [
+          {
+            "id": "d1mtyzs7",
+            "name": "PileVolcamon",
+            "role": "None",
+            "from": "incomplete",
+            "to": "complete"
+          },
+          {
+            "id": "de00who",
+            "name": "V-mon",
+            "role": "Hybrid",
+            "to": "complete"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-24T13:29:23.266Z-8kib7i",
       "finishedAt": "2026-12-24T13:29:23.266Z",
@@ -5528,32 +6208,6 @@
       "apiDiffs": [],
       "summary": {
         "finishedAt": "2026-11-03T23:07:35.779Z",
-        "mode": "force",
-        "refreshedCount": 558,
-        "dpsUp": [],
-        "dpsDown": [],
-        "dpsNew": [],
-        "tankUp": [],
-        "tankDown": [],
-        "tankNew": [],
-        "healerUp": [],
-        "healerDown": [],
-        "healerNew": [],
-        "statusChanges": []
-      }
-    },
-    {
-      "id": "2026-11-03T13:51:21.533Z-9npltf",
-      "finishedAt": "2026-11-03T13:51:21.533Z",
-      "mode": "force",
-      "refreshedCount": 558,
-      "apiCount": 0,
-      "tierCount": 0,
-      "sampleDigimon": [],
-      "apiDiffById": {},
-      "apiDiffs": [],
-      "summary": {
-        "finishedAt": "2026-11-03T13:51:21.533Z",
         "mode": "force",
         "refreshedCount": 558,
         "dpsUp": [],
