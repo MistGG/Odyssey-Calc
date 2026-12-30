@@ -1,6 +1,74 @@
 {
-  "updated_at": "2026-12-30T05:13:48.892Z",
+  "updated_at": "2026-12-30T13:56:54.753Z",
   "runs": [
+    {
+      "id": "2026-12-30T13:56:54.786Z-cgc29r",
+      "finishedAt": "2026-12-30T13:56:54.786Z",
+      "mode": "force",
+      "refreshedCount": 581,
+      "apiCount": 2,
+      "tierCount": 1,
+      "sampleDigimon": [
+        {
+          "id": "drh623u",
+          "name": "Dukemon Crimson Mode",
+          "cause": "api"
+        },
+        {
+          "id": "d1ppbxz0",
+          "name": "Armagemon",
+          "cause": "api"
+        }
+      ],
+      "apiDiffById": {
+        "drh623u": [
+          "Skill Crimson Lance Judgment cast_time: 2 -> 3"
+        ],
+        "d1ppbxz0": [
+          "Skill Armageddon description: \"Armagemon sweeps his whole body through the target in one ruinous arc.\" -> \"Armagemon condenses all his power into a black sun and hurls it down on the target.\""
+        ]
+      },
+      "apiDiffs": [
+        {
+          "id": "drh623u",
+          "name": "Dukemon Crimson Mode",
+          "lines": [
+            "Skill Crimson Lance Judgment cast_time: 2 -> 3"
+          ]
+        },
+        {
+          "id": "d1ppbxz0",
+          "name": "Armagemon",
+          "lines": [
+            "Skill Armageddon description: \"Armagemon sweeps his whole body through the target in one ruinous arc.\" -> \"Armagemon condenses all his power into a black sun and hurls it down on the target.\""
+          ]
+        }
+      ],
+      "summary": {
+        "finishedAt": "2026-12-30T13:56:54.786Z",
+        "mode": "force",
+        "refreshedCount": 581,
+        "dpsUp": [],
+        "dpsDown": [
+          {
+            "id": "drh623u",
+            "name": "Dukemon Crimson Mode",
+            "role": "Hybrid",
+            "before": 30139.774716699718,
+            "after": 28612.31794310583,
+            "delta": -1527.4567735938872
+          }
+        ],
+        "dpsNew": [],
+        "tankUp": [],
+        "tankDown": [],
+        "tankNew": [],
+        "healerUp": [],
+        "healerDown": [],
+        "healerNew": [],
+        "statusChanges": []
+      }
+    },
     {
       "id": "2026-12-30T05:13:48.922Z-04lf5l",
       "finishedAt": "2026-12-30T05:13:48.922Z",
@@ -6162,32 +6230,6 @@
       "apiDiffs": [],
       "summary": {
         "finishedAt": "2026-11-09T04:58:27.912Z",
-        "mode": "force",
-        "refreshedCount": 559,
-        "dpsUp": [],
-        "dpsDown": [],
-        "dpsNew": [],
-        "tankUp": [],
-        "tankDown": [],
-        "tankNew": [],
-        "healerUp": [],
-        "healerDown": [],
-        "healerNew": [],
-        "statusChanges": []
-      }
-    },
-    {
-      "id": "2026-11-08T21:52:39.348Z-2zw0oi",
-      "finishedAt": "2026-11-08T21:52:39.348Z",
-      "mode": "force",
-      "refreshedCount": 559,
-      "apiCount": 0,
-      "tierCount": 0,
-      "sampleDigimon": [],
-      "apiDiffById": {},
-      "apiDiffs": [],
-      "summary": {
-        "finishedAt": "2026-11-08T21:52:39.348Z",
         "mode": "force",
         "refreshedCount": 559,
         "dpsUp": [],
